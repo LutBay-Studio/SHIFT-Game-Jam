@@ -521,16 +521,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59761bdcf4626354fb02f3708342147d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LifeCycleEvents
-  hasOnAwakeEvent: 0
-  onAwakeGameobject:
-    m_PersistentCalls:
-      m_Calls: []
-  hasOnEnableEvent: 0
+  hasOnEnableEvent: 1
   onEnableGameobject:
     m_PersistentCalls:
       m_Calls: []
-  hasOnDisableEvent: 0
+  hasOnDisableEvent: 1
   onDisableGameobject:
+    m_PersistentCalls:
+      m_Calls: []
+  hasOnAwakeEvent: 0
+  onAwakeGameobject:
     m_PersistentCalls:
       m_Calls: []
   hasOnStartEvent: 0
