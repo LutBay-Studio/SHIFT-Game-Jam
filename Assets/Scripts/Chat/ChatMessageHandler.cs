@@ -22,11 +22,14 @@ public class ChatMessageHandler : MonoBehaviour
     {
         messageText.maxVisibleCharacters = 0;
         messageText.text = message;
-        for (int i = 0; i < messageText.text.Length; i++)
+        messageText.ForceMeshUpdate();
+        int total = messageText.textInfo.characterCount;
+        for (int i = 1; i <= total; i++)
         {
             messageText.maxVisibleCharacters = i;
             yield return new WaitForSeconds(0.07f);
         }
+        messageText.maxVisibleCharacters = int.MaxValue;
         OnTypingComplete?.Invoke();
         Destroy(this);
     }
@@ -36,15 +39,16 @@ public class ChatMessageHandler : MonoBehaviour
     /// <summary>
     /// Caches component references and shows the "is typing" placeholder for the given entry.
     /// </summary>
-    /// <param name="chatEntry">The chat entry providing the user info and message text.</param>
-    public void SetMessageInfo(ChatEntry chatEntry)
+    /// <param name="userInfo">The user whose name and icon are displayed.</param>
+    /// <param name="messageEntry">The message entry providing the message text.</param>
+    public void SetMessageInfo(UserInfo userInfo, MessageEntry messageEntry)
     {
         messageText = transform.GetComponent<TextMeshProUGUI>();
         userIconImage = transform.GetComponentInChildren<Image>();
-        userName = chatEntry.userInfo.UserName;
+        userName = userInfo.UserName;
         messageText.text = $"{userName} is typing...";
-        userIconImage.sprite = chatEntry.userInfo.UserIcon;
-        message = chatEntry.message;
+        userIconImage.sprite = userInfo.UserIcon;
+        message = messageEntry.message;
     }
 
     /// <summary>

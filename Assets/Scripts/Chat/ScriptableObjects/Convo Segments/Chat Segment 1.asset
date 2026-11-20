@@ -15,14 +15,46 @@ MonoBehaviour:
   chatEntries:
   - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
     needsPlayerInput: 0
-    abbreviatedMessage: 
-    message: Hey Hey Listen!
+    messageEntries:
+    - abbreviatedMessage: Hey
+      message: Hey Hey Listen
     typingStartDelay: 3
-    postMessageWait: 2
+    postMessageWait: 0
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 1
-    abbreviatedMessage: Shut up
-    message: SHUT UP BITCH!
+    messageEntries:
+    - abbreviatedMessage: Bitch
+      message: Bitch shut up!
+    - abbreviatedMessage: Fuck
+      message: The fuck you want!?
+    - abbreviatedMessage: '*IGNORE*'
+      message: ...
     typingStartDelay: 3
     postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - abbreviatedMessage: 
+      message: Hey I just want to tell you to fuck off.
+    - abbreviatedMessage: 
+      message: Many things, but would settle for you to die.
+    - abbreviatedMessage: 
+      message: BITCH LISTEN TO ME WHEN I AM TALKING TO YOU!
+    typingStartDelay: 3
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - abbreviatedMessage: 
+      message: I need you to go here now
+    typingStartDelay: 3
+    postMessageWait: 1.5
+  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - abbreviatedMessage: 
+      message: -THIS ACCOUNT HAS BEEN RESTRICTED FORM SENDING CHAT MESSAGES DUE TO
+        VIOLATING PLATFORM POLOCIES-
+    typingStartDelay: 0
+    postMessageWait: 5
   completeConvoEventId: Intro Done

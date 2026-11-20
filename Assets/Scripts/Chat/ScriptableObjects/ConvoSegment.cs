@@ -7,11 +7,17 @@ public struct ChatEntry
 {
     public UserInfo userInfo;
     public bool needsPlayerInput;
+    public MessageEntry[] messageEntries;
+    public float typingStartDelay;
+    public float postMessageWait;
+}
+
+[System.Serializable]
+public struct MessageEntry
+{
     public string abbreviatedMessage;
     [TextArea(3, 10)]
     public string message;
-    public float typingStartDelay;
-    public float postMessageWait;
 }
 #endregion
 
