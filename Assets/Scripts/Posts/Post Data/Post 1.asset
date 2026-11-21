@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
-    postText: 
+    postText: HEY HEY
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - Tag1
     - Tag2
-    postSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+    postSprite: {fileID: 21300000, guid: be5152e99cc02e9449dbd48b4933eac8, type: 3}
   commentsList:
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    postText: 
+    postText: YO
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - Tag1
     postSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   - userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
-    postText: 
+    postText: THe FUC you doing
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - Tag1

@@ -17,6 +17,7 @@ MonoBehaviour:
     postText: 
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
+    - Tag2
     - Tag3
     postSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   commentsList:

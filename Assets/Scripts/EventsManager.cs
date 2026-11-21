@@ -6,7 +6,7 @@ using UnityEngine.Events;
 public struct CustomComputerEvents
 {
     public string eventName;
-    public UnityEvent CustomEvent;
+    public UnityEvent<string> CustomEvent;
 }
 
 public class EventsManager : MonoBehaviour
@@ -17,7 +17,7 @@ public class EventsManager : MonoBehaviour
 
     [SerializeField] private List<CustomComputerEvents> eventList = new List<CustomComputerEvents>();
 
-    private Dictionary<string, UnityEvent> eventDictionary = new Dictionary<string, UnityEvent>();
+    private Dictionary<string, UnityEvent<string>> eventDictionary = new Dictionary<string, UnityEvent<string>>();
 
     #endregion
 
@@ -47,7 +47,7 @@ public class EventsManager : MonoBehaviour
     /// <param name="eventName">The key used to look up the event in the event dictionary.</param>
     public void TriggerCustomEvent(string eventName)
     {
-        if (eventDictionary.TryGetValue(eventName, out var e)) e?.Invoke();
+        if (eventDictionary.TryGetValue(eventName, out var e)) e?.Invoke(eventName);
         else Debug.LogWarning($"No event named '{eventName}'", this);
     }
 

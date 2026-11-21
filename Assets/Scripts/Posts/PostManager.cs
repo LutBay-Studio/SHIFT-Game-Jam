@@ -11,8 +11,9 @@ public class PostManager : MonoBehaviour
 {
     [SerializeField] private DropdownOptions tagOptions;
     [SerializeField] private List<PostData> postList = new List<PostData>();
-    [ReadOnly]
-    [SerializeField] private SerializableDictionary<string, PostDataGroup> postTagGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
+    [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> postTagGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
+
+    [SerializeField] private FeedContentHandler feedContentHandler;
 
     private void OnValidate()
     {
@@ -45,5 +46,10 @@ public class PostManager : MonoBehaviour
                 // else: the post uses a tag that isn't in tagOptions, so it's skipped
             }
         }
+    }
+
+    public void FilterPosts(string tag)
+    {
+        feedContentHandler.InitFeed(postTagGroupDictionary[tag].posts.ToArray());
     }
 }
