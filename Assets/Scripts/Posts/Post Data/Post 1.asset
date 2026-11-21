@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: Post 1
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - Tag1
+    - Tag2
+    postSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - Tag1
+    postSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  - userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - Tag1
+    postSprite: {fileID: 21300000, guid: 67b1396b4a6d9154eb4e912a433c991d, type: 3}
