@@ -16,7 +16,29 @@ public class HyperlinkTextUpdateHandler : MonoBehaviour
     private void Awake()
     {
         textObject = GetComponent<TMP_Text>();
-        StyleLinks();
+
+    }
+    private void OnEnable()
+    {
+        TMPro_EventManager.TEXT_CHANGED_EVENT.Add(OnTextChanged);
+    }
+
+    private void OnDisable()
+    {
+        TMPro_EventManager.TEXT_CHANGED_EVENT.Remove(OnTextChanged);
+    }
+    #endregion
+
+    #region Private Methods
+    /// <summary>
+    /// Listens to when the text is updated to reapply the text styling.
+    /// </summary>
+    private void OnTextChanged(Object obj)
+    {
+        if (obj == textObject)
+        {
+            StyleLinks();
+        }
     }
     #endregion
 

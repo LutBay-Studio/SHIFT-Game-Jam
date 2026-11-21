@@ -33,6 +33,6 @@ public class PostData : ScriptableObject
     public string CommentUserName(int index) { return commentsList[index].userInfo.UserName; }
     public Sprite CommentUserIcon(int index) {  return commentsList[index].userInfo.UserIcon; } 
     public string CommentContentText(int index) { return commentsList[index].postText; }
-    //public string[] CommentTags(int index) { return commentsList[index].postTags; }
+    public string[] CommentTags(int index) { return commentsList[index].postTags; }
     public Sprite CommentSprite(int index) { return commentsList[index].postSprite; }
 }
