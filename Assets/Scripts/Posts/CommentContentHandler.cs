@@ -16,7 +16,7 @@ public class CommentContentHandler : MonoBehaviour
         string content = commentContent;
         foreach (string s in tags)
         {
-            content += $"<link=\"{s}\">#{s}</link> ";
+            content += $" <link=\"{s}\">#{s}</link>";
         }
 
         commentContentText.text = content;

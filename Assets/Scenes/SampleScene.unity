@@ -937,11 +937,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PostManager
   tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+  userList:
+  - {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+  - {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+  - {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+  - {fileID: 11400000, guid: efe88317c7c1b0d4f90619645d0357db, type: 2}
+  - {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
   postList:
   - {fileID: 11400000, guid: ccfb91a5039e9b34e96b46f092ae77fc, type: 2}
   - {fileID: 11400000, guid: 846382750ede630449139ec891f02718, type: 2}
   - {fileID: 11400000, guid: 51f52891d149da1488b01d5ac996b8ba, type: 2}
-  postTagGroupDictionary:
+  postGroupDictionary:
     keys:
     - Tag1
     - Tag2
@@ -957,6 +964,24 @@ MonoBehaviour:
       - {fileID: 11400000, guid: 846382750ede630449139ec891f02718, type: 2}
     - posts:
       - {fileID: 11400000, guid: 51f52891d149da1488b01d5ac996b8ba, type: 2}
+  userPostGroupDictionary:
+    keys:
+    - NPC
+    - NPC1
+    - NPC2
+    - NPC3
+    - NPC4
+    - Player
+    values:
+    - posts:
+      - {fileID: 11400000, guid: ccfb91a5039e9b34e96b46f092ae77fc, type: 2}
+      - {fileID: 11400000, guid: 846382750ede630449139ec891f02718, type: 2}
+      - {fileID: 11400000, guid: 51f52891d149da1488b01d5ac996b8ba, type: 2}
+    - posts: []
+    - posts: []
+    - posts: []
+    - posts: []
+    - posts: []
   feedContentHandler: {fileID: 436980224}
 --- !u!114 &436980220
 MonoBehaviour:
@@ -2863,6 +2888,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1596138144}
   - component: {fileID: 1596138143}
+  - component: {fileID: 1596138145}
   m_Layer: 0
   m_Name: ~Events Mgr
   m_TagString: Untagged
@@ -2883,33 +2909,97 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EventsManager
   eventList:
-  - eventName: j
+  - eventName: NPC
     CustomEvent:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1377141869}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - eventName: Intro Done
+  - eventName: NPC1
     CustomEvent:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 812707138}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventName: NPC2
+    CustomEvent:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventName: NPC3
+    CustomEvent:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventName: NPC4
+    CustomEvent:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventName: Player
+    CustomEvent:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 436980219}
+          m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
+          m_MethodName: FilterPostsByUser
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -2921,11 +3011,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 436980219}
           m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
-          m_MethodName: FilterPosts
+          m_MethodName: FilterPostsByTag
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -2937,11 +3027,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 436980219}
           m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
-          m_MethodName: FilterPosts
+          m_MethodName: FilterPostsByTag
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -2953,11 +3043,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 436980219}
           m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
-          m_MethodName: FilterPosts
+          m_MethodName: FilterPostsByTag
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -2969,16 +3059,19 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 436980219}
           m_TargetAssemblyTypeName: PostManager, Assembly-CSharp
-          m_MethodName: FilterPosts
+          m_MethodName: FilterPostsByTag
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgumentAssemblyTypeName: 
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+  eventDictionary:
+    keys: []
+    values: []
 --- !u!4 &1596138144
 Transform:
   m_ObjectHideFlags: 0
@@ -2994,6 +3087,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1596138145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1596138142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7852cfe495c94740a6e6436c308e81c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UsernameEventUpdated
+  postMgr: {fileID: 436980219}
+  tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+  usersList:
+  - {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+  - {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+  - {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+  - {fileID: 11400000, guid: efe88317c7c1b0d4f90619645d0357db, type: 2}
+  - {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
 --- !u!1 &1662661031
 GameObject:
   m_ObjectHideFlags: 0

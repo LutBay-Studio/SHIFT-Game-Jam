@@ -6,6 +6,7 @@ using UnityEngine;
 
 // Put this file in a folder named "Editor" (e.g. Assets/Editor/SearchableListsEditor.cs).
 // It gives every top-level List<T> / array on every MonoBehaviour a search box.
+// Lists of Unity objects (prefabs, assets, components...) also accept drag and drop, including multiple objects at once.
 // Scripts that have their own specific custom editor keep using that editor instead.
 [CanEditMultipleObjects]
 [CustomEditor(typeof(MonoBehaviour), true)]
@@ -14,16 +15,37 @@ public class SearchableListsEditor : Editor
     #region Variables
 
     private readonly Dictionary<string, string> searches = new Dictionary<string, string>();
+    private readonly Dictionary<string, Rect> listRects = new Dictionary<string, Rect>();
+    private static readonly Dictionary<string, Type> objectTypeCache = new Dictionary<string, Type>();
 
     #endregion
 
     #region Private Methods
 
     /// <summary>
-    /// Draws a list or array property as a foldout with a search field, add button, and remove buttons per element.
+    /// Draws a list or array property and makes the whole list area a drag and drop target.
     /// </summary>
     /// <param name="list">The serialized list or array property to draw.</param>
     private void drawSearchableList(SerializedProperty list)
+    {
+        // Handled before drawing so drops over individual elements add to the list instead of replacing one element
+        handleDrop(list);
+
+        Rect area = EditorGUILayout.BeginVertical();
+        drawListContents(list);
+        EditorGUILayout.EndVertical();
+
+        if (Event.current.type == EventType.Repaint)
+        {
+            listRects[list.propertyPath] = area;
+        }
+    }
+
+    /// <summary>
+    /// Draws a list as a foldout with a search field, add button, and remove buttons per element.
+    /// </summary>
+    /// <param name="list">The serialized list or array property to draw.</param>
+    private void drawListContents(SerializedProperty list)
     {
         drawFoldout(list);
         if (!list.isExpanded) return;
@@ -74,6 +96,117 @@ public class SearchableListsEditor : Editor
         EditorGUILayout.EndHorizontal();
 
         EditorGUI.indentLevel--;
+    }
+
+    /// <summary>
+    /// Adds dragged objects to the list when they are dropped anywhere on it, even while it is collapsed.
+    /// </summary>
+    /// <param name="list">The serialized list or array property that may receive the drop.</param>
+    private void handleDrop(SerializedProperty list)
+    {
+        Event e = Event.current;
+        if (e.type != EventType.DragUpdated && e.type != EventType.DragPerform) return;
+        if (!listRects.TryGetValue(list.propertyPath, out Rect area) || !area.Contains(e.mousePosition)) return;
+
+        Type elementType = getObjectElementType(list);
+        if (elementType == null) return;
+
+        var accepted = new List<UnityEngine.Object>();
+        foreach (UnityEngine.Object dropped in DragAndDrop.objectReferences)
+        {
+            UnityEngine.Object resolved = resolveDropped(dropped, elementType);
+            if (resolved != null)
+            {
+                accepted.Add(resolved);
+            }
+        }
+
+        if (accepted.Count == 0)
+        {
+            DragAndDrop.visualMode = DragAndDropVisualMode.Rejected;
+            return;
+        }
+
+        DragAndDrop.visualMode = DragAndDropVisualMode.Copy;
+
+        if (e.type == EventType.DragPerform)
+        {
+            DragAndDrop.AcceptDrag();
+            foreach (UnityEngine.Object obj in accepted)
+            {
+                list.InsertArrayElementAtIndex(list.arraySize);
+                list.GetArrayElementAtIndex(list.arraySize - 1).objectReferenceValue = obj;
+            }
+            GUI.changed = true;
+        }
+
+        e.Use();
+    }
+
+    /// <summary>
+    /// Finds the Unity object type a list holds, or null if the list is not a list of object references.
+    /// </summary>
+    /// <param name="list">The serialized list or array property.</param>
+    /// <returns>The element type, or null if the list does not hold object references.</returns>
+    private static Type getObjectElementType(SerializedProperty list)
+    {
+        string typeName = list.arrayElementType; // looks like "PPtr<$Sprite>" for object references
+        if (!typeName.StartsWith("PPtr<$")) return null;
+
+        string name = typeName.Substring(6, typeName.Length - 7);
+        if (objectTypeCache.TryGetValue(name, out Type cached))
+        {
+            return cached;
+        }
+
+        Type found = name == "Object" ? typeof(UnityEngine.Object) : null;
+        if (found == null)
+        {
+            foreach (Type type in TypeCache.GetTypesDerivedFrom<UnityEngine.Object>())
+            {
+                if (type.Name == name)
+                {
+                    found = type;
+                    break;
+                }
+            }
+        }
+
+        objectTypeCache[name] = found;
+        return found;
+    }
+
+    /// <summary>
+    /// Converts a dragged object into something the list can hold, e.g. a GameObject into one of its components.
+    /// </summary>
+    /// <param name="dropped">The object that was dragged.</param>
+    /// <param name="elementType">The type the list holds.</param>
+    /// <returns>The object to add, or null if the dragged object does not fit.</returns>
+    private static UnityEngine.Object resolveDropped(UnityEngine.Object dropped, Type elementType)
+    {
+        if (elementType.IsInstanceOfType(dropped))
+        {
+            return dropped;
+        }
+
+        if (typeof(Component).IsAssignableFrom(elementType))
+        {
+            if (dropped is GameObject go)
+            {
+                return go.GetComponent(elementType);
+            }
+            if (dropped is Component component)
+            {
+                return component.GetComponent(elementType);
+            }
+        }
+
+        if (elementType == typeof(GameObject) && dropped is Component source)
+        {
+            return source.gameObject;
+        }
+
+        return null;
     }
 
     /// <summary>
