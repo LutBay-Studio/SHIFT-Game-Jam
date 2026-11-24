@@ -1,7 +1,8 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "NewUser", menuName = "Chat/UserInfo")]
+[CreateAssetMenu(fileName = "NewUser", menuName = "Data/Profile/UserInfo")]
 public class UserInfo : ScriptableObject
 {
     #region Variables
@@ -11,6 +12,12 @@ public class UserInfo : ScriptableObject
     [SerializeField] private Sprite userIcon;
     [SerializeField] private bool isOnline;
     public event Action<UserInfo> OnOnlineStatusChanged;
+
+    [SerializeField] private List<string> networksList = new List<string>();
+    [SerializeField] private string birthdayDate;
+    [SerializeField] private string location;
+
+    [SerializeField] private GalleryData galleryData;
     #endregion
 
     #region Public API
@@ -62,6 +69,42 @@ public class UserInfo : ScriptableObject
         get
         {
             return isNPC;
+        }
+
+    }
+    
+    public List<string> Networks
+    {
+        get
+        {
+            return networksList;
+        }
+
+    }
+
+    public string Birthday
+    {
+        get
+        {
+            return birthdayDate;
+        }
+
+    }
+
+    public string Location
+    {
+        get
+        {
+            return location;
+        }
+
+    }
+
+    public GalleryData Gallery
+    {
+        get
+        {
+            return galleryData;
         }
 
     }

@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class FeedContentHandler : MonoBehaviour
 {
-    [SerializeField] private List<PostData> feedPostList = new List<PostData>();
+    [SerializeField, ReadOnly] private List<PostData> feedPostList = new List<PostData>();
 
     [SerializeField] private GameObject postPrefab;
     [SerializeField] private RectTransform contentRectTransform;
@@ -13,6 +13,13 @@ public class FeedContentHandler : MonoBehaviour
     private void Start()
     {
         ResetFeed();
+    }
+
+    public void SetPostList(List<PostData> list)
+    {
+        feedPostList.Clear();
+        foreach (PostData post in list)
+            feedPostList.Add(post);
     }
 
     public void ResetFeed()

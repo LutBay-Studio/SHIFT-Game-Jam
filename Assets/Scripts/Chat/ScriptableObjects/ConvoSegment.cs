@@ -21,7 +21,7 @@ public struct MessageEntry
 }
 #endregion
 
-[CreateAssetMenu(fileName = "NewChat", menuName = "Chat/ChatSegment")]
+[CreateAssetMenu(fileName = "NewChat", menuName = "Data/Chat/ChatSegment")]
 public class ConvoSegment : ScriptableObject
 {
     #region Variables

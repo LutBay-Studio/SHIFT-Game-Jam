@@ -36,6 +36,8 @@ public class PostManager : MonoBehaviour
         postGroupDictionary.Clear();
         userPostGroupDictionary.Clear();
 
+        feedContentHandler.SetPostList(postList);
+
         // ---- Empty groups for tags ----
         if (tagOptions != null && tagOptions.options != null)
         {

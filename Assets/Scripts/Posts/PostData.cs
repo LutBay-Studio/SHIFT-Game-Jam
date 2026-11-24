@@ -16,10 +16,11 @@ public struct PostContent
 }
 
 [Serializable]
-[CreateAssetMenu(fileName = "NewPost", menuName = "Feed/Post")]
+[CreateAssetMenu(fileName = "NewPost", menuName = "Data/Feed/Post")]
 public class PostData : ScriptableObject
 {
     [SerializeField] private PostContent mainPost;
+    [SerializeField] private List<UserInfo> postLikes = new List<UserInfo>();
 
     [SerializeField] private List<PostContent> commentsList = new List<PostContent>();
 
