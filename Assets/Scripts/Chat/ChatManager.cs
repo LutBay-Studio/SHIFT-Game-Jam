@@ -19,6 +19,8 @@ public class ChatManager : MonoBehaviour
     [Header("Chat Data")]
     [SerializeField] private List<ChatBatch> chatBatches = new List<ChatBatch>();
     [Header("UI References")]
+    [SerializeField] private Image npcImage;
+    [SerializeField] private Image playerImage;
     [SerializeField] private GameObject chatEntryPrefab;
     [SerializeField] private RectTransform chatRectTransform;
     [SerializeField] private Button[] optionButtons;
@@ -68,6 +70,7 @@ public class ChatManager : MonoBehaviour
     /// </summary>
     private IEnumerator ChatSequence()
     {
+        SetProfilePicture();
         lastPlayerChoice = 0;
         for (int i = 0; i < currentChat.ChatEntries.Count; i++)
         {
@@ -158,6 +161,36 @@ public class ChatManager : MonoBehaviour
         {
             b.gameObject.SetActive(false);
         }
+    }
+
+    /// <summary>
+    /// Sets the profile pictures of the user and npc.
+    /// </summary>
+    private void SetProfilePicture()
+    {
+        Sprite npcSprite = null;
+        Sprite playerSprite = null;
+        foreach (var chat in currentChat.ChatEntries)
+        {
+            if (npcSprite != null && playerSprite != null)
+            {
+                break;
+            }
+            if (chat.userInfo.NPCStatus && npcSprite == null)
+            {
+                npcSprite = chat.userInfo.UserIcon;
+                continue;
+            }
+
+            if (!chat.userInfo.NPCStatus && playerSprite == null)
+            {
+                playerSprite = chat.userInfo.UserIcon;
+                continue;
+            }
+        }
+        
+        npcImage.sprite = npcSprite;
+        playerImage.sprite = playerSprite;
     }
     #endregion
 

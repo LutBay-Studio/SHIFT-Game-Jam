@@ -3,13 +3,13 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.UIElements;
 
 public class ChatMessageHandler : MonoBehaviour
 {
     #region Variables
     public static Action OnTypingComplete;
     private TextMeshProUGUI messageText;
-    private Image userIconImage;
     private string userName;
     private string message;
     #endregion
@@ -21,10 +21,13 @@ public class ChatMessageHandler : MonoBehaviour
     private IEnumerator TypingSequence()
     {
         messageText.maxVisibleCharacters = 0;
-        messageText.text = message;
+        string totalMessage = $"<b>{userName}: </b>{message}";
+        messageText.text = totalMessage;
+        int usernameCharacterCount = userName.Length + 2;
+        messageText.maxVisibleCharacters = usernameCharacterCount;
         messageText.ForceMeshUpdate();
         int total = messageText.textInfo.characterCount;
-        for (int i = 1; i <= total; i++)
+        for (int i = usernameCharacterCount; i <= total; i++)
         {
             messageText.maxVisibleCharacters = i;
             yield return new WaitForSeconds(0.07f);
@@ -43,11 +46,9 @@ public class ChatMessageHandler : MonoBehaviour
     /// <param name="messageEntry">The message entry providing the message text.</param>
     public void SetMessageInfo(UserInfo userInfo, MessageEntry messageEntry)
     {
-        messageText = transform.GetComponent<TextMeshProUGUI>();
-        userIconImage = transform.GetComponentInChildren<Image>();
+        messageText = GetComponent<TextMeshProUGUI>();
         userName = userInfo.UserName;
-        messageText.text = $"{userName} is typing...";
-        userIconImage.sprite = userInfo.UserIcon;
+        messageText.text = $"<b>{userName}</b><i> is typing...</i>";
         message = messageEntry.message;
     }
 

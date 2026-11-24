@@ -12,5 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41662fd8e57ac13449c35184eeafd63d, type: 3}
   m_Name: Player
   m_EditorClassIdentifier: Assembly-CSharp::UserInfo
+  isNPC: 0
   userName: Player
   userIcon: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+  isOnline: 1
