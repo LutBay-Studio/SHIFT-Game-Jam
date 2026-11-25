@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class FriendStatusView : MonoBehaviour
+public class ChatStatusView : MonoBehaviour
 {
     [SerializeField] private Image profileImage;
     [SerializeField] private Image statusIndicatorImage;

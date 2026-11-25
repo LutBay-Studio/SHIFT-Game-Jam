@@ -1,16 +1,15 @@
-using System.Collections.Generic;
 using UnityEngine;
 
 public class InitEventListUpdated : MonoBehaviour
 {
 #if UNITY_EDITOR
     [SerializeField] private PostManager postMgr;
-    
+
     [Header("Tags")]
     [SerializeField] private DropdownOptions tagOptions;
-    
+
     [Header("User Data")]
-    [SerializeField] private List<UserInfo> usersList = new List<UserInfo>();
+    [SerializeField] private UserDatabase userDatabase;
 
     [ContextMenu("Update All Events (Users + Tags)")]
     public void UpdateAllEvents()
@@ -23,17 +22,15 @@ public class InitEventListUpdated : MonoBehaviour
     public void UpdateUsernameEvent()
     {
         EventsManager eventsMgr = GetComponent<EventsManager>();
-        if (eventsMgr == null) return;
+        if (eventsMgr == null || userDatabase == null) return;
 
-        foreach (UserInfo user in usersList)
+        foreach (UserInfo user in userDatabase.Users)
         {
-            if (user != null) // Remove if UserInfo is a struct
-            {
-                // Automatically assigns loginHandler.OnUserLoggedIn in the Inspector!
-                eventsMgr.AddEditorEventToList(
-                    user.UserName,
-                    postMgr != null ? postMgr.FilterPostsByUser : null);
-            }
+            if (user == null || string.IsNullOrEmpty(user.UserName)) continue;
+
+            eventsMgr.AddEditorEventToList(
+                user.UserName,
+                postMgr != null ? postMgr.FilterPostsByUser : null);
         }
     }
 
@@ -41,14 +38,15 @@ public class InitEventListUpdated : MonoBehaviour
     public void UpdateTagEvent()
     {
         EventsManager eventsMgr = GetComponent<EventsManager>();
-        if (eventsMgr == null || tagOptions == null) return;
+        if (eventsMgr == null || tagOptions == null || tagOptions.options == null) return;
 
         foreach (string tagOption in tagOptions.options)
         {
+            if (string.IsNullOrEmpty(tagOption)) continue;
+
             eventsMgr.AddEditorEventToList(
                 tagOption,
-                postMgr != null ? postMgr.FilterPostsByTag : null
-            );
+                postMgr != null ? postMgr.FilterPostsByTag : null);
         }
     }
 #endif

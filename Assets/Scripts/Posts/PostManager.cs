@@ -11,32 +11,45 @@ public class PostDataGroup
 public class PostManager : MonoBehaviour
 {
     [SerializeField] private DropdownOptions tagOptions;
-    [SerializeField] private List<UserInfo> userList = new List<UserInfo>();
-    [SerializeField] private List<PostData> postList = new List<PostData>();
+    [SerializeField] private UserDatabase userDatabase;
+    [SerializeField] private PostDatabase postDatabase;
+    [SerializeField] private FeedContentHandler feedContentHandler;
 
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> postGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> userPostGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
 
-    [SerializeField] private FeedContentHandler feedContentHandler;
-
-    private void OnValidate()
+    private void Awake()
     {
         UpdatePostDictionary();
     }
 
-    // Adjust this to match how PostData references its author
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        // Safe to rebuild in the editor so the ReadOnly dictionaries stay visible/up to date
+        UpdatePostDictionary();
+    }
+#endif
+
     private string GetPostUserName(PostData post)
     {
-        return post.MainUserName != null ? post.MainUserName : null;
+        return post.MainUserName;
     }
 
     [ContextMenu("Update Post Dictionary")]
     private void UpdatePostDictionary()
     {
+        if (postDatabase == null || userDatabase == null)
+            return;
+
         postGroupDictionary.Clear();
         userPostGroupDictionary.Clear();
 
-        feedContentHandler.SetPostList(postList);
+        List<PostData> posts = postDatabase.Posts;
+        List<UserInfo> users = userDatabase.Users;
+
+        if (feedContentHandler != null)
+            feedContentHandler.SetPostList(posts);
 
         // ---- Empty groups for tags ----
         if (tagOptions != null && tagOptions.options != null)
@@ -49,18 +62,17 @@ public class PostManager : MonoBehaviour
         }
 
         // ---- Empty groups for users ----
-        foreach (UserInfo user in userList)
+        foreach (UserInfo user in users)
         {
             if (user == null || string.IsNullOrEmpty(user.UserName)) continue;
             userPostGroupDictionary.TryAdd(user.UserName, new PostDataGroup { posts = new List<PostData>() });
         }
 
         // ---- Sort posts into both dictionaries ----
-        foreach (PostData post in postList)
+        foreach (PostData post in posts)
         {
             if (post == null) continue;
 
-            // By tag
             if (post.MainPostTags != null)
             {
                 foreach (string t in post.MainPostTags)
@@ -70,7 +82,6 @@ public class PostManager : MonoBehaviour
                 }
             }
 
-            // By user
             string userName = GetPostUserName(post);
             if (!string.IsNullOrEmpty(userName) &&
                 userPostGroupDictionary.TryGetValue(userName, out var userGroup))

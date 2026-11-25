@@ -5,8 +5,8 @@ using UnityEngine.UI;
 
 public class ProfileManager : MonoBehaviour
 {
-    [SerializeField] private List<UserInfo> usersList = new List<UserInfo>();
-    [SerializeField, ReadOnly] private SerializableDictionary<string,UserInfo> usersDictionary = new SerializableDictionary<string, UserInfo>();
+    [SerializeField] private UserDatabase userDatabase;
+    [SerializeField, ReadOnly] private SerializableDictionary<string, UserInfo> usersDictionary = new SerializableDictionary<string, UserInfo>();
 
     [SerializeField] private Image profileImage;
     [SerializeField] private TextMeshProUGUI profileAlbumText;
@@ -18,13 +18,40 @@ public class ProfileManager : MonoBehaviour
     [Header("")]
     [SerializeField] private GalleryImagesHandler galleryImagesHandler;
 
-    public void Start()
+    private const string PlayerUserName = "Player";
+
+    private void Start()
     {
-        foreach (UserInfo user in usersList)
+        UpdateUsersDictionary();
+
+        if (usersDictionary.TryGetValue(PlayerUserName, out UserInfo player))
+            UpdateProfileSidebar(player);
+        else
+            Debug.LogWarning($"ProfileManager: no user found with the name '{PlayerUserName}'");
+    }
+
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        UpdateUsersDictionary();
+    }
+#endif
+
+    [ContextMenu("Update Users Dictionary")]
+    private void UpdateUsersDictionary()
+    {
+        if (userDatabase == null)
+            return;
+
+        usersDictionary.Clear();
+
+        foreach (UserInfo user in userDatabase.Users)
         {
-            usersDictionary.Add(user.UserName, user);
+            if (user == null || string.IsNullOrEmpty(user.UserName)) continue;
+
+            if (!usersDictionary.TryAdd(user.UserName, user))
+                Debug.LogWarning($"ProfileManager: duplicate user name '{user.UserName}' in UserDatabase");
         }
-        UpdateProfileSidebar(usersDictionary["Player"]);
     }
 
     private void UpdateProfileSidebar(UserInfo userProfile)

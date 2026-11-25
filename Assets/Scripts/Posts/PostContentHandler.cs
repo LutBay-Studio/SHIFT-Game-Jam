@@ -25,7 +25,7 @@ public class PostContentHandler : MonoBehaviour
 
         foreach (string s in postData.MainPostTags)
         {
-            contentText += $"<link=\"{s}\">#{s}</link> ";
+            contentText += $"<link=\"{s}\">{s}</link> ";
         }
 
         postContentText.text = contentText;
