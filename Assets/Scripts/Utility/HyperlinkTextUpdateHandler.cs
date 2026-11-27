@@ -1,67 +1,29 @@
 using System.Text.RegularExpressions;
-using TMPro;
 using UnityEngine;
 
-[ExecuteAlways]
 public class HyperlinkTextUpdateHandler : MonoBehaviour
 {
-    #region Variables
     [Header("Link Style")]
     [SerializeField] private Color linkColor = new Color32(0x33, 0x99, 0xFF, 255);
     [SerializeField] private bool addUnderline = true;
-    private TMP_Text textObject;
-    #endregion
 
-    #region Unity Lifecycle
-    private void Awake()
-    {
-        textObject = GetComponent<TMP_Text>();
+    private static readonly Regex LinkRegex = new Regex(
+        @"(<link\b[^>]*>)(.*?)(</link>)",
+        RegexOptions.Singleline | RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
-    }
-    private void OnEnable()
-    {
-        TMPro_EventManager.TEXT_CHANGED_EVENT.Add(OnTextChanged);
-    }
-
-    private void OnDisable()
-    {
-        TMPro_EventManager.TEXT_CHANGED_EVENT.Remove(OnTextChanged);
-    }
-    #endregion
-
-    #region Private Methods
     /// <summary>
-    /// Listens to when the text is updated to reapply the text styling.
+    /// Returns the input string with the contents of every link tag wrapped in the
+    /// configured color and optional underline. Does not touch any TMP component.
     /// </summary>
-    private void OnTextChanged(Object obj)
+    public string StyleLinks(string input)
     {
-        if (obj == textObject)
-        {
-            StyleLinks();
-        }
-    }
-    #endregion
+        if (string.IsNullOrEmpty(input))
+            return input;
 
-    #region Public API
-    /// <summary>
-    /// Wraps the contents of every link tag in the text with the configured color and optional underline.
-    /// </summary>
-    public void StyleLinks()
-    {
-        if (textObject == null)
-        {
-            return;
-        }
-        string hexColor = ColorUtility.ToHtmlStringRGB(linkColor);
-        string openStyle = $"<color=#{hexColor}>" + (addUnderline ? "<u>" : "");
-        string closeStyle = (addUnderline ? "</u>" : "") + "</color>";
-        string pattern = @"(<link\b[^>]*>)(.*?)(</link>)";
-        textObject.text = Regex.Replace(
-            textObject.text,
-            pattern,
-            $"$1{openStyle}$2{closeStyle}$3",
-            RegexOptions.Singleline | RegexOptions.IgnoreCase
-        );
+        string hex = ColorUtility.ToHtmlStringRGB(linkColor);
+        string open = $"<color=#{hex}>" + (addUnderline ? "<u>" : "");
+        string close = (addUnderline ? "</u>" : "") + "</color>";
+
+        return LinkRegex.Replace(input, $"$1{open}$2{close}$3");
     }
-    #endregion
 }

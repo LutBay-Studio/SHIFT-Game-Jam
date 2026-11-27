@@ -1352,7 +1352,7 @@ MonoBehaviour:
     bottomLeft: {r: 1, g: 1, b: 1, a: 1}
     bottomRight: {r: 1, g: 1, b: 1, a: 1}
   m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 11400000, guid: d25179c8c36260b419393f5d2aee5b5b, type: 2}
+  m_spriteAsset: {fileID: 11400000, guid: a558929d59df3034bbcbd1b83dea3cf0, type: 2}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
   m_TextStyleHashCode: -1183493901

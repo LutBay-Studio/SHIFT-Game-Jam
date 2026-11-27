@@ -21,9 +21,9 @@ public static class AddZeroWidthFe0fToSpriteAsset
         TMP_SpriteGlyph zeroGlyph = new TMP_SpriteGlyph
         {
             index = zeroGlyphIndex,
-            metrics = new UnityEngine.TextCore.GlyphMetrics(0, 0, 0, 0, 0),
+            metrics = new UnityEngine.TextCore.GlyphMetrics(0, 1, 0, 0, 0),
             glyphRect = new UnityEngine.TextCore.GlyphRect(0, 0, 0, 0),
-            scale = 0f
+            scale = 1f
         };
         spriteAsset.spriteGlyphTable.Add(zeroGlyph);
 
