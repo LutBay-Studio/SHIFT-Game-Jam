@@ -19,6 +19,11 @@ public class CommentContentHandler : MonoBehaviour
             content += $" <link=\"{s}\">{s}</link>";
         }
 
+        // If the comment text has a HyperlinkTextUpdateHandler, style the links before assigning.
+        // Otherwise the links are left unstyled.
+        if (commentContentText.TryGetComponent(out HyperlinkTextUpdateHandler linkStyler))
+            content = linkStyler.StyleLinks(content);
+
         commentContentText.text = content;
     }
 }

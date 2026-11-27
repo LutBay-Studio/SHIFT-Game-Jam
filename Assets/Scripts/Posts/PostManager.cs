@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 [Serializable]
 public class PostDataGroup
@@ -15,11 +17,16 @@ public class PostManager : MonoBehaviour
     [SerializeField] private PostDatabase postDatabase;
     [SerializeField] private FeedContentHandler feedContentHandler;
 
+    [SerializeField] private Button returnButton;
+    [SerializeField] private TextMeshProUGUI feedHeaderText;
+
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> postGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> userPostGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
 
     private void Awake()
     {
+        returnButton.onClick.AddListener(ShowAllPosts);
+        returnButton.gameObject.SetActive(false);
         UpdatePostDictionary();
     }
 
@@ -30,6 +37,11 @@ public class PostManager : MonoBehaviour
         UpdatePostDictionary();
     }
 #endif
+
+    private void Start()
+    {
+        ShowAllPosts();
+    }
 
     private string GetPostUserName(PostData post)
     {
@@ -97,6 +109,10 @@ public class PostManager : MonoBehaviour
             feedContentHandler.InitFeed(group.posts.ToArray());
         else
             Debug.LogWarning($"PostManager: no tag group found for '{tag}'");
+
+        feedHeaderText.text = $"Showing posts for {tag}";
+
+        returnButton.gameObject.SetActive(true);
     }
 
     public void FilterPostsByUser(string userName)
@@ -105,5 +121,19 @@ public class PostManager : MonoBehaviour
             feedContentHandler.InitFeed(group.posts.ToArray());
         else
             Debug.LogWarning($"PostManager: no user group found for '{userName}'");
+
+        if (group.posts[0].MainUserNPCStatus)
+            feedHeaderText.text = $"{userName.Replace("@","")}'s Posts";
+        else
+            feedHeaderText.text = $"Your Posts";
+
+        returnButton.gameObject.SetActive(true);
+    }
+
+    public void ShowAllPosts()
+    {
+        feedHeaderText.text = $"Home";
+        returnButton.gameObject.SetActive(false);
+        feedContentHandler.ResetFeed();
     }
 }

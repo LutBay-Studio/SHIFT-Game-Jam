@@ -29,6 +29,7 @@ public class PostData : ScriptableObject
     public string MainPostContentText { get { return mainPost.postText; } }
     public string[] MainPostTags { get { return mainPost.postTags; } }
     public Sprite MainPostSprite { get { return mainPost.postSprite; } }
+    public bool MainUserNPCStatus { get { return mainPost.userInfo.NPCStatus; } }
 
     public int CommentsListCount { get { return commentsList.Count; } }
     public string CommentUserName(int index) { return commentsList[index].userInfo.UserName; }

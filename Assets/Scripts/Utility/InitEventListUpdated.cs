@@ -4,6 +4,7 @@ public class InitEventListUpdated : MonoBehaviour
 {
 #if UNITY_EDITOR
     [SerializeField] private PostManager postMgr;
+    [SerializeField] private ProfileManager profileMgr;
 
     [Header("Tags")]
     [SerializeField] private DropdownOptions tagOptions;
@@ -31,6 +32,10 @@ public class InitEventListUpdated : MonoBehaviour
             eventsMgr.AddEditorEventToList(
                 user.UserName,
                 postMgr != null ? postMgr.FilterPostsByUser : null);
+
+            eventsMgr.AddEditorEventToList(
+                user.UserName, 
+                profileMgr.ChangeProfileSideBar);
         }
     }
 

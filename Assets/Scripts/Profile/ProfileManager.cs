@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.UI;
 
 public class ProfileManager : MonoBehaviour
@@ -8,6 +9,7 @@ public class ProfileManager : MonoBehaviour
     [SerializeField] private UserDatabase userDatabase;
     [SerializeField, ReadOnly] private SerializableDictionary<string, UserInfo> usersDictionary = new SerializableDictionary<string, UserInfo>();
 
+    [SerializeField] private Button returnButton;
     [SerializeField] private Image profileImage;
     [SerializeField] private TextMeshProUGUI profileAlbumText;
     [SerializeField] private GameObject networkPrefab;
@@ -18,16 +20,15 @@ public class ProfileManager : MonoBehaviour
     [Header("")]
     [SerializeField] private GalleryImagesHandler galleryImagesHandler;
 
-    private const string PlayerUserName = "Player";
+    private string PlayerUserName = "Player";
 
     private void Start()
     {
         UpdateUsersDictionary();
 
-        if (usersDictionary.TryGetValue(PlayerUserName, out UserInfo player))
-            UpdateProfileSidebar(player);
-        else
-            Debug.LogWarning($"ProfileManager: no user found with the name '{PlayerUserName}'");
+        SetProfileToPlayer();
+
+        returnButton.onClick.AddListener(SetProfileToPlayer);
     }
 
 #if UNITY_EDITOR
@@ -36,6 +37,19 @@ public class ProfileManager : MonoBehaviour
         UpdateUsersDictionary();
     }
 #endif
+
+    public void ChangeProfileSideBar(string username)
+    {
+        UpdateProfileSidebar(usersDictionary[username]);
+    }
+
+    private void SetProfileToPlayer()
+    {
+        if (usersDictionary.TryGetValue(PlayerUserName, out UserInfo player))
+            UpdateProfileSidebar(player);
+        else
+            Debug.LogWarning($"ProfileManager: no user found with the name '{PlayerUserName}'");
+    }
 
     [ContextMenu("Update Users Dictionary")]
     private void UpdateUsersDictionary()
@@ -51,13 +65,16 @@ public class ProfileManager : MonoBehaviour
 
             if (!usersDictionary.TryAdd(user.UserName, user))
                 Debug.LogWarning($"ProfileManager: duplicate user name '{user.UserName}' in UserDatabase");
+
+            if (!user.NPCStatus) PlayerUserName = user.UserName;
         }
     }
 
     private void UpdateProfileSidebar(UserInfo userProfile)
     {
         profileImage.sprite = userProfile.UserIcon;
-        profileAlbumText.text = $"Photo Album ({userProfile.Gallery.SpriteList.Count})";
+        int photoCount = userProfile.Gallery?.SpriteList?.Count ?? 0;
+        profileAlbumText.text = $"Photo Album ({photoCount})";
 
         for (int i = networkContentRectTransform.childCount - 1; i >= 0; i--)
         {

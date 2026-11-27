@@ -5,6 +5,7 @@ using UnityEngine.UI;
 public class FeedContentHandler : MonoBehaviour
 {
     [SerializeField, ReadOnly] private List<PostData> feedPostList = new List<PostData>();
+    [SerializeField, ReadOnly] private List<PostContentHandler> postHandlerList = new List<PostContentHandler>();
 
     [SerializeField] private GameObject postPrefab;
     [SerializeField] private RectTransform contentRectTransform;
@@ -20,8 +21,37 @@ public class FeedContentHandler : MonoBehaviour
         feedPostList.Clear();
         foreach (PostData post in list)
             feedPostList.Add(post);
+
+        // Remove handlers whose post no longer exists
+        for (int i = postHandlerList.Count - 1; i >= 0; i--)
+        {
+            PostContentHandler handler = postHandlerList[i];
+
+            if (handler == null)
+            {
+                postHandlerList.RemoveAt(i);
+                continue;
+            }
+
+            bool stillExists = false;
+            foreach (PostData post in feedPostList)
+            {
+                if (handler.ComparePost(post))
+                {
+                    stillExists = true;
+                    break;
+                }
+            }
+
+            if (!stillExists)
+            {
+                Destroy(handler.gameObject);
+                postHandlerList.RemoveAt(i);
+            }
+        }
     }
 
+    [ContextMenu("Initialize Feed")]
     public void ResetFeed()
     {
         InitFeed(feedPostList.ToArray());
@@ -29,18 +59,30 @@ public class FeedContentHandler : MonoBehaviour
 
     public void InitFeed(PostData[] posts)
     {
-        if (contentRectTransform.childCount > 0)
-        {
-            for (int i = 0; i < contentRectTransform.childCount; i++)
-            {
-                Destroy(contentRectTransform.GetChild(i).gameObject);
-            }
-        }
-
+        // Spawn handlers only for posts that don't have one yet
         foreach (PostData postData in posts)
         {
-            PostContentHandler postContentHandler = Instantiate(postPrefab, contentRectTransform).GetComponent<PostContentHandler>();
-            postContentHandler.InitPost(postData);
+            if (postHandlerList.Exists(h => h.ComparePost(postData)))
+                continue;
+
+            PostContentHandler handler = Instantiate(postPrefab, contentRectTransform).GetComponent<PostContentHandler>();
+            handler.InitPost(postData);
+            postHandlerList.Add(handler);
+        }
+
+        // Show handlers whose post is in the array, hide the rest
+        foreach (PostContentHandler handler in postHandlerList)
+        {
+            bool shouldShow = false;
+            foreach (PostData postData in posts)
+            {
+                if (handler.ComparePost(postData))
+                {
+                    shouldShow = true;
+                    break;
+                }
+            }
+            handler.gameObject.SetActive(shouldShow);
         }
     }
 }

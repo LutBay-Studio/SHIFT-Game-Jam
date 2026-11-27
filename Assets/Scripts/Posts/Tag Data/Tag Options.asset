@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Tag Options
   m_EditorClassIdentifier: Assembly-CSharp::DropdownOptions
   options:
-  - Tag1
-  - Tag2
-  - Tag3
-  - Tag4
+  - '#RememberWhen'
+  - '#Memories'
+  - '#Throwback'
+  - '#Music'
+  - '#Concert'
+  - '#Jazz'
+  - '#Classic'
+  - '#Vinyl'
+  - '#Calloway'
+  - '#Armstrong'
+  - '#Chill'
+  - '#OSC'

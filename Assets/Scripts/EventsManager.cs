@@ -72,32 +72,96 @@ public class EventsManager : MonoBehaviour
     }
 
 #if UNITY_EDITOR
+    //public void AddEditorEventToList(string eventName, UnityAction<string> targetMethod = null)
+    //{
+    //    if (string.IsNullOrWhiteSpace(eventName)) return;
+
+    //    // Prevent duplicates
+    //    foreach (var existing in eventList)
+    //    {
+    //        if (existing.eventName == eventName) return;
+    //    }
+
+    //    UnityEvent<string> newEvent = new UnityEvent<string>();
+
+    //    // Automatically wire up the Inspector listener if a method was provided
+    //    if (targetMethod != null)
+    //    {
+    //        UnityEventTools.AddPersistentListener(newEvent, targetMethod);
+    //    }
+
+    //    eventList.Add(new CustomComputerEvents
+    //    {
+    //        eventName = eventName,
+    //        CustomEvent = newEvent
+    //    });
+
+    //    UnityEditor.EditorUtility.SetDirty(this);
+    //}
     public void AddEditorEventToList(string eventName, UnityAction<string> targetMethod = null)
     {
         if (string.IsNullOrWhiteSpace(eventName)) return;
 
-        // Prevent duplicates
-        foreach (var existing in eventList)
+        int existingIndex = -1;
+
+        // 1. Find existing event entry by name
+        for (int i = 0; i < eventList.Count; i++)
         {
-            if (existing.eventName == eventName) return;
+            if (eventList[i].eventName == eventName)
+            {
+                existingIndex = i;
+                break;
+            }
         }
 
-        UnityEvent<string> newEvent = new UnityEvent<string>();
+        // 2. Get the existing struct or create a new one
+        CustomComputerEvents targetEntry = existingIndex >= 0
+            ? eventList[existingIndex]
+            : new CustomComputerEvents
+            {
+                eventName = eventName,
+                CustomEvent = new UnityEvent<string>()
+            };
 
-        // Automatically wire up the Inspector listener if a method was provided
+        // 3. Add the listener only if it isn't already registered
         if (targetMethod != null)
         {
-            UnityEventTools.AddPersistentListener(newEvent, targetMethod);
+            if (targetEntry.CustomEvent == null)
+                targetEntry.CustomEvent = new UnityEvent<string>();
+
+            if (!IsPersistentListenerAlreadyAdded(targetEntry.CustomEvent, targetMethod))
+            {
+                UnityEventTools.AddPersistentListener(targetEntry.CustomEvent, targetMethod);
+            }
         }
 
-        eventList.Add(new CustomComputerEvents
-        {
-            eventName = eventName,
-            CustomEvent = newEvent
-        });
+        // 4. Write the struct back to the list (or add it if new)
+        if (existingIndex >= 0)
+            eventList[existingIndex] = targetEntry;
+        else
+            eventList.Add(targetEntry);
 
         UnityEditor.EditorUtility.SetDirty(this);
     }
+
+    private bool IsPersistentListenerAlreadyAdded(UnityEventBase unityEvent, UnityAction<string> targetMethod)
+    {
+        Object targetObj = targetMethod.Target as Object;
+        string methodName = targetMethod.Method.Name;
+
+        int count = unityEvent.GetPersistentEventCount();
+        for (int i = 0; i < count; i++)
+        {
+            if (unityEvent.GetPersistentTarget(i) == targetObj &&
+                unityEvent.GetPersistentMethodName(i) == methodName)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
 #endif
 
     #endregion

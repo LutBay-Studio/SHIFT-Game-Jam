@@ -17,9 +17,11 @@ public class PostContentHandler : MonoBehaviour
     public void InitPost(PostData postData)
     {
         this.postData = postData;
-        
+
+        gameObject.name = $"[{postData.name}] {gameObject.name}";
+
         userIconImage.sprite = postData.MainUserIcon;
-        usernameText.text = postData.MainUserName;
+        usernameText.text = $"<link=\"{postData.MainUserName}\">{postData.MainUserName}</link> ";
 
         string contentText = $"{postData.MainPostContentText}\n";
 
@@ -28,18 +30,32 @@ public class PostContentHandler : MonoBehaviour
             contentText += $"<link=\"{s}\">{s}</link> ";
         }
 
+        // Style the links in the string first, then assign once.
+        if (postContentText.TryGetComponent(out HyperlinkTextUpdateHandler linkStyler))
+            contentText = linkStyler.StyleLinks(contentText);
+
         postContentText.text = contentText;
-        postContentText.transform.GetComponent<HyperlinkTextUpdateHandler>().StyleLinks();
 
         if (postData.MainPostSprite != null)
             postImage.sprite = postData.MainPostSprite;
         else
             postImage.gameObject.SetActive(false);
 
-        for(int i = 0; i < postData.CommentsListCount; i++)
+        for (int i = 0; i < postData.CommentsListCount; i++)
         {
-            CommentContentHandler comment = Instantiate(commentPrefab, commentsPanelRectTransform).GetComponent<CommentContentHandler>();
-            comment.InitComment(postData.CommentSprite(i), postData.CommentUserName(i), postData.CommentContentText(i),postData.CommentTags(i));
+            CommentContentHandler comment = Instantiate(commentPrefab, commentsPanelRectTransform)
+                .GetComponent<CommentContentHandler>();
+
+            comment.InitComment(
+                postData.CommentSprite(i),
+                postData.CommentUserName(i),
+                postData.CommentContentText(i),
+                postData.CommentTags(i));
         }
+    }
+
+    public bool ComparePost(PostData postData)
+    {
+        return postData == this.postData;
     }
 }
