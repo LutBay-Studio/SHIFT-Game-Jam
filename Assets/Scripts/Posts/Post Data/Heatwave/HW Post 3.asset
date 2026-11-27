@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: HW Post 3
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postText: "<b>THE SUN NEVER RISES ON A MORE BEAUTIFUL CITY! \n\nDID YOU KNOW:</b>
+      Zama's name comes from an old Mayan word meaning \"City of Dawn\"?! How fitting!
+      A city built around the promise of a new day, and what a bountiful promise
+      it is!\n\nFrom the first morning bell to the last rays over the rooftops, there's
+      a reason our people cherish the daylight, Don't forget to catch the sunrise
+      tomorrow on Zama!\n---------------------------------------------------------------------------------------------------\nAs
+      the SUN sets it focuses its light on the moon to reflect back to us.\nKeep
+      in touch and share your stories with us for a chance to have them featured!
+      We keep an eye on you."
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []

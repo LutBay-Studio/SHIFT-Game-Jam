@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: DN Post 1
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: efe88317c7c1b0d4f90619645d0357db, type: 2}
+    postText: "<b>Daybreak Morning Brief</b>\n\n<b>Weather:</b> Sunny and cold, with
+      a high of 47\xB0F and northwest winds at 10\u201315 mph.\n\n<b>Traffic:</b>
+      Fifth Street remains closed between Linden and Oak for water main repairs.
+      Reopening is expected Monday.\n\n<b>Safety:</b> Overnight foot traffic in the
+      east districts will face increased monitoring through the holiday weekend.
+      The city calls this routine seasonal staffing.\n\n<b>Survey:</b> The Community
+      Pulse report is available online. Residents can still complete the survey at
+      any district service desk today.\n\n<b>Markets:</b> Fifth Street Market reopens
+      Saturday with a revised layout. All returning vendors have been assigned stalls.\n\n<b>Health:</b>
+      Free flu shots are available at Eastside Clinic from 10 a.m. to 3 p.m. Walk-ins
+      are welcome; visitors will be asked to confirm their address.\n\n<b>Update:</b>
+      Community Services has contacted the Birchwood Lane resident previously reported
+      as unreachable by city notices. No further details were provided."
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []
