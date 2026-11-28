@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UserInfo
   isNPC: 1
   userName: '@TheAmberPatrol'
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  userIcon: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   isOnline: 0
   networksList: []
   birthdayDate: 

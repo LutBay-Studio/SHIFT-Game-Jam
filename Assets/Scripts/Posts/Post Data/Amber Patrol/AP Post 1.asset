@@ -22,5 +22,12 @@ MonoBehaviour:
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
-  postLikes: []
-  commentsList: []
+  postLikes:
+  - {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postText: This is really cool
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#RememberWhen'
+    postSprite: {fileID: 0}

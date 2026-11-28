@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UserInfo
   isNPC: 1
   userName: '@TheHeatwave'
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  userIcon: {fileID: 21300000, guid: 5ed786cbc34afed489a06b2679fcd0fa, type: 3}
   isOnline: 0
   networksList: []
   birthdayDate: 

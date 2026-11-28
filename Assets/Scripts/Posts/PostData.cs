@@ -11,7 +11,7 @@ public struct PostContent
 
     [DynamicDropdown("tagOptions")]
     public string[] postTags;
-
+    [Tooltip("IMPORTANT!\nComment: postSprite is not used. Can leave empty.\n\nMainPost: Can leave empty for a text only post")]
     public Sprite postSprite;
 }
 

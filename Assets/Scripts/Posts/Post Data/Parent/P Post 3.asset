@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: P Post 3
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postText: Finally got around to organizing the old records. So many wonderful
+      artists in here! If anyone knows where I can find more classic jazz albums,
+      please let me know.
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#Classic'
+    - '#Vinyl'
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []

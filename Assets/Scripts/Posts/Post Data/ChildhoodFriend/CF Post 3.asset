@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: CF Post 3
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postText: "I remember back in high school, me and my bestiee \U0001F46D would
+      go to the school cafeteria together where we post our brunch pics on a daily
+      basis! \U0001F60B  Missin\u2019 u so much <link=@Estelle>@Estelle</link>! \U0001F618
+      How bout\u2019 we hit the karaoke \U0001F3A4\U0001F3B5 after hours like we
+      did back in the dayy. "
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#Memories'
+    - '#Throwback'
+    - '#Music'
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []

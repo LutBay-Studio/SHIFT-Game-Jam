@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: CW Post 1
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: 244984f1745510a43a2f9d66240b92d2, type: 2}
+    postText: "In the crib. Straight up \u201Csinging it\u201D and by \u201Cit\u201D,
+      haha, well. Let\u2019s just say. My favorite jazz hits of the OGs. Weird how
+      Jazz can bring out the motion with the emotion, you know? Like a story starting
+      from Nat King Cole\u2019s \u201COrange Colored Sky\u201D, to Billie Holiday\u2019s
+      \u201CEasy Living\u201D, then The Ink Spots with \u201CInto Each Life Some
+      Rain Must Fall\". You can just make a story out of those three mentioned, but
+      if we add my most recent discovery from the Betty Boop Cartoon which I found
+      in some old-world archives, then we can add a finisher to our story. From an
+      episode titled \"BETTY BOOP in SNOW-WHITE\" a funky clown just goes bustin
+      a move while singing Cab Calloway\u2019s \u201CSt. James Infirmary\u201D. Put
+      this at the end of our first three songs and we get a four song story that
+      starts with meeting a lover to losing them! MUSIC BABY."
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#Memories'
+    - '#Throwback'
+    - '#OG'
+    - '#Jazz'
+    - '#Calloway'
+    - '#Music'
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []
