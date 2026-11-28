@@ -938,6 +938,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DesktopWindow
   titleBar: {fileID: 6348893174382865982}
+  minimizeButton: {fileID: 2564215126668892347}
+  closeButton: {fileID: 4692063118004978971}
+  startOpen: 0
   canvas: {fileID: 0}
   rect: {fileID: 0}
 --- !u!1 &3536395514398623350

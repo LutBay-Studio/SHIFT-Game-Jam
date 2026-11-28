@@ -29,16 +29,28 @@ public class ChatManager : MonoBehaviour
     [SerializeField] private GameObject chatEntryPrefab;
     [SerializeField] private RectTransform chatRectTransform;
     [SerializeField] private Button[] optionButtons;
+
+    // Fires with true when an unread message appears, false when it is cleared.
+    public event System.Action<bool> OnUnreadChanged;
+
     private int selectedOption = -1;
     private int lastPlayerChoice = 0;
     private ConvoSegment currentChat;
     private bool isTypingMessage = false;
+    private bool hasUnread = false;
+    private UserInfo playerInfo;
+    private DesktopWindow window;
     private Dictionary<string, ConvoSegment> chatDictionary = new Dictionary<string, ConvoSegment>();
+
+    // No window means nothing to gate on, so treat it as always focused.
+    private bool IsFocused => window == null || window.IsFocused;
     #endregion
 
     #region Unity Lifecycle
     private void Awake()
     {
+        window = GetComponent<DesktopWindow>();
+
         foreach (ChatBatch b in chatBatches)
         {
             if (!chatDictionary.TryAdd(b.batchID, b.convoSegment))
@@ -51,21 +63,22 @@ public class ChatManager : MonoBehaviour
             int index = i;
             optionButtons[i].onClick.AddListener(() => SelectOption(index));
         }
+
+        // Awake still runs on a disabled component, Start does not,
+        // so hide the options here to cover the chat managers you disable.
+        HideOptions();
     }
 
     private void OnEnable()
     {
         ChatMessageHandler.OnTypingComplete += OnTypeAnimationComplete;
+        if (window != null) window.OnFocusChanged += HandleFocusChanged;
     }
 
     private void OnDisable()
     {
         ChatMessageHandler.OnTypingComplete -= OnTypeAnimationComplete;
-    }
-
-    private void Start()
-    {
-        HideOptions();
+        if (window != null) window.OnFocusChanged -= HandleFocusChanged;
     }
     #endregion
 
@@ -84,6 +97,17 @@ public class ChatManager : MonoBehaviour
                 Debug.LogWarning($"Chat entry {i} has no messages", this);
                 continue;
             }
+
+            // Player-side messages only play while this window is focused.
+            // NPC messages never wait.
+            bool isPlayerMessage = chatEntry.needsPlayerInput
+                                   || (playerInfo != null && chatEntry.userInfo == playerInfo);
+            if (isPlayerMessage && !IsFocused)
+            {
+                SetUnread(true); // the chat is waiting on the player, so flag it
+                yield return new WaitUntil(() => IsFocused);
+            }
+
             MessageEntry messageEntry;
             if (chatEntry.needsPlayerInput)
             {
@@ -101,6 +125,13 @@ public class ChatManager : MonoBehaviour
             GameObject chatMessage = Instantiate(chatEntryPrefab, chatRectTransform);
             ChatMessageHandler messageHandler = chatMessage.GetComponent<ChatMessageHandler>();
             messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry);
+
+            // New NPC message appeared while the player isn't looking at this chat
+            if (!isPlayerMessage && !IsFocused)
+            {
+                SetUnread(true);
+            }
+
             if (!chatEntry.needsPlayerInput)
             {
                 yield return new WaitForSeconds(chatEntry.typingStartDelay);
@@ -119,6 +150,18 @@ public class ChatManager : MonoBehaviour
     private void OnTypeAnimationComplete()
     {
         isTypingMessage = false;
+    }
+
+    private void HandleFocusChanged(bool focused)
+    {
+        if (focused) SetUnread(false);
+    }
+
+    private void SetUnread(bool value)
+    {
+        if (hasUnread == value) return;
+        hasUnread = value;
+        OnUnreadChanged?.Invoke(value);
     }
 
     /// <summary>
@@ -177,6 +220,8 @@ public class ChatManager : MonoBehaviour
     /// <param name="player">The player's info.</param>
     public void SetProfiles(UserInfo npc, UserInfo player)
     {
+        playerInfo = player; // used to tell player messages from NPC messages
+
         if (npc != null && npcImage != null)
         {
             npcImage.sprite = npc.UserIcon;

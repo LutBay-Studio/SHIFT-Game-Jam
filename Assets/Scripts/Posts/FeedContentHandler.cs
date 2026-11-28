@@ -1,6 +1,9 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public class FeedContentHandler : MonoBehaviour
 {
@@ -44,7 +47,11 @@ public class FeedContentHandler : MonoBehaviour
 
             if (!stillExists)
             {
-                Destroy(handler.gameObject);
+                if (Application.isPlaying)
+                    Destroy(handler.gameObject);
+                else
+                    DestroyImmediate(handler.gameObject);
+
                 postHandlerList.RemoveAt(i);
             }
         }
@@ -55,7 +62,7 @@ public class FeedContentHandler : MonoBehaviour
     {
         InitFeed(feedPostList.ToArray());
     }
-    
+
     [ContextMenu("Clean Stale Post Handler References")]
     private void CleanPostHandlerList()
     {
@@ -70,7 +77,7 @@ public class FeedContentHandler : MonoBehaviour
             if (postHandlerList.Exists(h => h.ComparePost(postData)))
                 continue;
 
-            PostContentHandler handler = Instantiate(postPrefab, contentRectTransform).GetComponent<PostContentHandler>();
+            PostContentHandler handler = SpawnPostPrefab().GetComponent<PostContentHandler>();
             handler.InitPost(postData);
             postHandlerList.Add(handler);
         }
@@ -89,5 +96,26 @@ public class FeedContentHandler : MonoBehaviour
             }
             handler.gameObject.SetActive(shouldShow);
         }
+
+#if UNITY_EDITOR
+        // Ensures Unity saves the changes made to postHandlerList in Edit Mode
+        if (!Application.isPlaying)
+        {
+            EditorUtility.SetDirty(this);
+        }
+#endif
+    }
+
+    private GameObject SpawnPostPrefab()
+    {
+#if UNITY_EDITOR
+        if (!Application.isPlaying)
+        {
+            GameObject instance = (GameObject)PrefabUtility.InstantiatePrefab(postPrefab, contentRectTransform);
+            Undo.RegisterCreatedObjectUndo(instance, "Spawn Post Prefab");
+            return instance;
+        }
+#endif
+        return Instantiate(postPrefab, contentRectTransform);
     }
 }

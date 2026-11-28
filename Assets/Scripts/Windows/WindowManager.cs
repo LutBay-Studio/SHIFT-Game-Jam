@@ -9,9 +9,17 @@ public class WindowManager : MonoBehaviour
     [SerializeField] int baseSortingOrder = 0;
     [SerializeField] bool clampToScreen = true;
 
+    [Tooltip("Empty GameObject placed outside the screen. Closed windows are moved here.")]
+    [SerializeField] Transform offscreenPoint;
+
     readonly List<RaycastResult> results = new();
     DesktopWindow dragging;
+    DesktopWindow focused;
     Vector2 grabOffset;
+
+    // Where closed windows go. Falls back to a far-away point if none is assigned.
+    public Vector3 OffscreenPosition =>
+        offscreenPoint != null ? offscreenPoint.position : new Vector3(-10000f, -10000f, 0f);
 
     void Start() => ApplySortingOrder();
 
@@ -39,8 +47,7 @@ public class WindowManager : MonoBehaviour
         var window = hit.GetComponentInParent<DesktopWindow>();
         if (window == null || !canvasOrder.Contains(window.canvas)) return;
 
-        BringCanvasToFront(window.canvas);
-        window.transform.SetAsLastSibling(); // order within the canvas
+        BringToFront(window);
 
         // Drag only from the title bar, and not when a button on it was hit
         bool onTitleBar = hit.transform.IsChildOf(window.titleBar);
@@ -62,12 +69,38 @@ public class WindowManager : MonoBehaviour
         dragging.rect.position = target;
     }
 
+    public void BringToFront(DesktopWindow window)
+    {
+        if (!canvasOrder.Contains(window.canvas)) return;
+
+        BringCanvasToFront(window.canvas);
+        window.transform.SetAsLastSibling(); // order within the canvas
+        SetFocused(window);
+    }
+
+    // Called by DesktopWindow when it closes/minimizes.
+    public void NotifyClosed(DesktopWindow window)
+    {
+        if (focused == window) SetFocused(null);
+    }
+
     public void BringCanvasToFront(Canvas canvas)
     {
         if (canvasOrder[^1] == canvas) return;
         canvasOrder.Remove(canvas);
         canvasOrder.Add(canvas);
         ApplySortingOrder();
+    }
+
+    void SetFocused(DesktopWindow window)
+    {
+        if (focused == window) return;
+
+        DesktopWindow previous = focused;
+        focused = window;
+
+        if (previous != null) previous.SetFocused(false);
+        if (window != null) window.SetFocused(true);
     }
 
     void ApplySortingOrder()

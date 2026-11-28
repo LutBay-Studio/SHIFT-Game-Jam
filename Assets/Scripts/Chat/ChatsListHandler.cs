@@ -43,9 +43,7 @@ public class ChatsListHandler : MonoBehaviour
     [SerializeField] private List<ChatEntry> entries = new();
 
     private readonly Dictionary<UserInfo, ChatStatusView> views = new();
-    private readonly Dictionary<UserInfo, GameObject> chatRooms = new();
-
-    private UserInfo currentChat;
+    private readonly Dictionary<UserInfo, DesktopWindow> chatWindows = new();
 
     private void Awake()
     {
@@ -56,13 +54,26 @@ public class ChatsListHandler : MonoBehaviour
         {
             if (entry.npc == null || entry.view == null || entry.room == null) continue;
 
+            DesktopWindow window = entry.room.GetComponent<DesktopWindow>();
+            if (window == null)
+            {
+                Debug.LogWarning($"Chat room prefab for {entry.npc.UserName} has no DesktopWindow.", entry.room);
+                continue;
+            }
+
             views[entry.npc] = entry.view;
-            chatRooms[entry.npc] = entry.room.gameObject;
-            entry.room.gameObject.SetActive(false);
+            chatWindows[entry.npc] = window;
+
+            // Generated rooms are saved inactive in the editor. They must be active
+            // so the window can run; DesktopWindow (Start Open = false) hides it off screen.
+            entry.room.gameObject.SetActive(true);
 
             // Always sync name/icon/color/profile pictures from the UserInfo
             // so editor changes never require regenerating.
             ApplyNpcVisuals(entry);
+
+            // Show/hide the unread badge on the list entry
+            entry.room.OnUnreadChanged += entry.view.SetUnread;
 
             UserInfo captured = entry.npc;
             entry.view.GetComponentInChildren<Button>().onClick.AddListener(() => OpenChat(captured));
@@ -89,25 +100,15 @@ public class ChatsListHandler : MonoBehaviour
             npc.OnOnlineStatusChanged -= UpdateFriendsStatusList;
     }
 
-    // ---------- Chat room switching ----------
+    // ---------- Chat windows ----------
 
+    // Opens the chat window. First time -> default position, afterwards -> last position.
+    // If it's already open, DesktopWindow just brings it to the front.
+    // Closing is handled by each window's own close/minimize buttons.
     public void OpenChat(UserInfo npc)
     {
-        if (npc == currentChat || !chatRooms.TryGetValue(npc, out GameObject room))
-            return;
-
-        CloseCurrentChat();
-
-        room.SetActive(true);
-        currentChat = npc;
-    }
-
-    public void CloseCurrentChat()
-    {
-        if (currentChat != null && chatRooms.TryGetValue(currentChat, out GameObject room))
-            room.SetActive(false);
-
-        currentChat = null;
+        if (chatWindows.TryGetValue(npc, out DesktopWindow window))
+            window.Open();
     }
 
     // ---------- Status handling ----------
@@ -121,7 +122,7 @@ public class ChatsListHandler : MonoBehaviour
     private void UpdateFriendsStatusList(UserInfo npc)
     {
         views[npc].UpdateStatus(GetStatusColor(npc));
-        chatRooms[npc].GetComponent<ChatManager>().GetChatIndicator().color = GetStatusColor(npc);
+        chatWindows[npc].GetComponent<ChatManager>().GetChatIndicator().color = GetStatusColor(npc);
         MoveToCorrectList(npc);
     }
 
@@ -202,6 +203,7 @@ public class ChatsListHandler : MonoBehaviour
             ApplyNpcVisuals(entry);
             MarkEntryDirty(entry);
 
+            // Only keeps the editor tidy. Awake re-activates it at runtime.
             roomObj.SetActive(false);
 
             entries.Add(entry);
