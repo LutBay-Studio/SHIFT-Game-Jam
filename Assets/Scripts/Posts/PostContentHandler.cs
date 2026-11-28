@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -11,14 +14,28 @@ public class PostContentHandler : MonoBehaviour
     [SerializeField] private TextMeshProUGUI postContentText;
     [SerializeField] private Image postImage;
 
+    [SerializeField] private TextMeshProUGUI likeText;
+
     [SerializeField] private GameObject commentPrefab;
     [SerializeField] private RectTransform commentsPanelRectTransform;
+
+    [ContextMenu("Update Post")]
+    private void UpdatePost()
+    {
+        UpdatePostUI();
+    }
 
     public void InitPost(PostData postData)
     {
         this.postData = postData;
 
-        gameObject.name = $"[{postData.name}] {gameObject.name}";
+        UpdatePostUI();
+    }
+
+    private void UpdatePostUI()
+    {
+        if (!gameObject.name.Contains($"[{postData.name}]"))
+            gameObject.name = $"[{postData.name}] {gameObject.name}";
 
         userIconImage.sprite = postData.MainUserIcon;
         usernameText.text = $"<link=\"{postData.MainUserName}\">{postData.MainUserName}</link> ";
@@ -41,13 +58,27 @@ public class PostContentHandler : MonoBehaviour
         else
             postImage.gameObject.SetActive(false);
 
+        List<string> likeList = postData.LikeNames;
+        int count = likeList?.Count ?? 0;
+
+        likeText.text = count switch
+        {
+            0 => "Be the first to like this!",
+            1 => $"<link=\"{likeList[0]}\">{likeList[0]} </link> liked this!",
+            2 => $"<link=\"{likeList[0]}\">{likeList[0]} </link> and <link=\"{likeList[1]}\">{likeList[1]} </link> liked this!",
+            _ => $"<link=\"{likeList[0]}\">{likeList[0]} </link>, <link=\"{likeList[1]}\">{likeList[1]} </link> and {count - 2} others liked this!"
+        };
+
+        for (int i = 0; i < commentsPanelRectTransform.childCount; i++)
+            DestroyImmediate(commentsPanelRectTransform.GetChild(i).gameObject);
+
         for (int i = 0; i < postData.CommentsListCount; i++)
         {
             CommentContentHandler comment = Instantiate(commentPrefab, commentsPanelRectTransform)
                 .GetComponent<CommentContentHandler>();
 
             comment.InitComment(
-                postData.CommentSprite(i),
+                postData.CommentUserIcon(i),
                 postData.CommentUserName(i),
                 postData.CommentContentText(i),
                 postData.CommentTags(i));

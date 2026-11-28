@@ -830,6 +830,7 @@ GameObject:
   - component: {fileID: 7086679706415721217}
   - component: {fileID: 8526514896365376418}
   - component: {fileID: 6097682459007717522}
+  - component: {fileID: 142338748873445033}
   m_Layer: 5
   m_Name: Chat Panel
   m_TagString: Untagged
@@ -916,12 +917,29 @@ MonoBehaviour:
     convoSegment: {fileID: 11400000, guid: 73ed1cb494b8397408fdcebff865f122, type: 2}
   npcImage: {fileID: 5713215462884870152}
   playerImage: {fileID: 3512213524411765514}
+  chatStatusIndicatorImage: {fileID: 1488824363957214617}
+  chatHeaderText: {fileID: 7636301832694742508}
   chatEntryPrefab: {fileID: 2613402768731775297, guid: 8cac783f797771c44bee2643108112a4, type: 3}
   chatRectTransform: {fileID: 5424692083330389729}
   optionButtons:
   - {fileID: 6618456348425194188}
   - {fileID: 4499568936959556151}
   - {fileID: 4799227867062292968}
+--- !u!114 &142338748873445033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3510697599501464906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d63c4feeaf5e7344994920e4b0cde006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DesktopWindow
+  titleBar: {fileID: 6348893174382865982}
+  canvas: {fileID: 0}
+  rect: {fileID: 0}
 --- !u!1 &3536395514398623350
 GameObject:
   m_ObjectHideFlags: 0

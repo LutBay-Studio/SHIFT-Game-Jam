@@ -358,7 +358,7 @@ GameObject:
   - component: {fileID: 3529349163620245392}
   - component: {fileID: 2842575248427934699}
   m_Layer: 5
-  m_Name: Post Content Text (TMP) (1)
+  m_Name: Post Like Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -559,7 +559,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -559.88696}
+  m_AnchoredPosition: {x: 0, y: -291.327}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &8159144659436673253
@@ -1263,6 +1263,7 @@ MonoBehaviour:
   usernameText: {fileID: 6937491874771187658}
   postContentText: {fileID: 1283831968048081341}
   postImage: {fileID: 2941483377056524159}
+  likeText: {fileID: 1661820183299587788}
   commentPrefab: {fileID: 1976146847369423201, guid: 297232489134f7746931fa6a72095007, type: 3}
   commentsPanelRectTransform: {fileID: 7751885153401796651}
 --- !u!1 &9180149703642313261
@@ -1302,7 +1303,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -304.927}
+  m_AnchoredPosition: {x: 0, y: -36.367}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &8204974346068060222

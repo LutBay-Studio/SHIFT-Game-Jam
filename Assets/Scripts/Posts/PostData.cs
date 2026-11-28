@@ -30,6 +30,16 @@ public class PostData : ScriptableObject
     public string[] MainPostTags { get { return mainPost.postTags; } }
     public Sprite MainPostSprite { get { return mainPost.postSprite; } }
     public bool MainUserNPCStatus { get { return mainPost.userInfo.NPCStatus; } }
+    public List<string> LikeNames 
+    { 
+        get 
+        { 
+            List<string> list = new List<string>();
+            foreach (var item in postLikes)
+                list.Add(item.UserName);
+            return list;
+        } 
+    }
 
     public int CommentsListCount { get { return commentsList.Count; } }
     public string CommentUserName(int index) { return commentsList[index].userInfo.UserName; }

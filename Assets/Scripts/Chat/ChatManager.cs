@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 #region Structs
 [System.Serializable]
@@ -21,6 +24,8 @@ public class ChatManager : MonoBehaviour
     [Header("UI References")]
     [SerializeField] private Image npcImage;
     [SerializeField] private Image playerImage;
+    [SerializeField] private Image chatStatusIndicatorImage;
+    [SerializeField] private TextMeshProUGUI chatHeaderText;
     [SerializeField] private GameObject chatEntryPrefab;
     [SerializeField] private RectTransform chatRectTransform;
     [SerializeField] private Button[] optionButtons;
@@ -70,7 +75,6 @@ public class ChatManager : MonoBehaviour
     /// </summary>
     private IEnumerator ChatSequence()
     {
-        SetProfilePicture();
         lastPlayerChoice = 0;
         for (int i = 0; i < currentChat.ChatEntries.Count; i++)
         {
@@ -162,39 +166,34 @@ public class ChatManager : MonoBehaviour
             b.gameObject.SetActive(false);
         }
     }
-
-    /// <summary>
-    /// Sets the profile pictures of the user and npc.
-    /// </summary>
-    private void SetProfilePicture()
-    {
-        Sprite npcSprite = null;
-        Sprite playerSprite = null;
-        foreach (var chat in currentChat.ChatEntries)
-        {
-            if (npcSprite != null && playerSprite != null)
-            {
-                break;
-            }
-            if (chat.userInfo.NPCStatus && npcSprite == null)
-            {
-                npcSprite = chat.userInfo.UserIcon;
-                continue;
-            }
-
-            if (!chat.userInfo.NPCStatus && playerSprite == null)
-            {
-                playerSprite = chat.userInfo.UserIcon;
-                continue;
-            }
-        }
-        
-        npcImage.sprite = npcSprite;
-        playerImage.sprite = playerSprite;
-    }
     #endregion
 
     #region Public API
+    /// <summary>
+    /// Sets the profile pictures straight from the NPC and player UserInfo,
+    /// so they are correct even before any chat has started.
+    /// </summary>
+    /// <param name="npc">The NPC this chat room belongs to.</param>
+    /// <param name="player">The player's info.</param>
+    public void SetProfiles(UserInfo npc, UserInfo player)
+    {
+        if (npc != null && npcImage != null)
+        {
+            npcImage.sprite = npc.UserIcon;
+#if UNITY_EDITOR
+            EditorUtility.SetDirty(npcImage);
+#endif
+        }
+
+        if (player != null && playerImage != null)
+        {
+            playerImage.sprite = player.UserIcon;
+#if UNITY_EDITOR
+            EditorUtility.SetDirty(playerImage);
+#endif
+        }
+    }
+
     /// <summary>
     /// Looks up the chat with the given ID and starts playing it.
     /// </summary>
@@ -210,6 +209,7 @@ public class ChatManager : MonoBehaviour
             Debug.LogWarning($"No Chats named '{chatID}'", this);
             return;
         }
+
         StartCoroutine(ChatSequence());
     }
 
@@ -220,6 +220,16 @@ public class ChatManager : MonoBehaviour
     public void SelectOption(int index)
     {
         selectedOption = index;
+    }
+
+    public Image GetChatIndicator()
+    {
+        return chatStatusIndicatorImage;
+    }
+
+    public TextMeshProUGUI GetHeaderText()
+    {
+        return chatHeaderText;
     }
     #endregion
 }

@@ -10,7 +10,6 @@ public class FeedContentHandler : MonoBehaviour
     [SerializeField] private GameObject postPrefab;
     [SerializeField] private RectTransform contentRectTransform;
 
-
     private void Start()
     {
         ResetFeed();
@@ -55,6 +54,12 @@ public class FeedContentHandler : MonoBehaviour
     public void ResetFeed()
     {
         InitFeed(feedPostList.ToArray());
+    }
+    
+    [ContextMenu("Clean Stale Post Handler References")]
+    private void CleanPostHandlerList()
+    {
+        postHandlerList.RemoveAll(item => item == null);
     }
 
     public void InitFeed(PostData[] posts)
