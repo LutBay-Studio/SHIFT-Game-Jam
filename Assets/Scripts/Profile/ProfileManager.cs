@@ -17,6 +17,8 @@ public class ProfileManager : MonoBehaviour
     [SerializeField] private GameObject networkPrefab;
     [SerializeField] private RectTransform networkContentRectTransform;
     [SerializeField] private TextMeshProUGUI sloganText;
+    [SerializeField] private TextMeshProUGUI birthdayHeaderText;
+    [SerializeField] private TextMeshProUGUI locationHeaderText;
     [SerializeField] private TextMeshProUGUI birthdayText;
     [SerializeField] private TextMeshProUGUI locationText;
 
@@ -83,6 +85,9 @@ public class ProfileManager : MonoBehaviour
 
         if (userProfile.Networks.Count > 0)
         {
+            sloganText.gameObject.SetActive(false);
+            networkContentRectTransform.parent.gameObject.SetActive(true);
+
             for (int i = networkContentRectTransform.childCount - 1; i >= 0; i--)
             {
                 Destroy(networkContentRectTransform.GetChild(i).gameObject);
@@ -93,16 +98,28 @@ public class ProfileManager : MonoBehaviour
                 TextMeshProUGUI network = Instantiate(networkPrefab, networkContentRectTransform).GetComponent<TextMeshProUGUI>();
                 network.text = n;
             }
-            sloganText.gameObject.SetActive(false);
+            
+            birthdayHeaderText.gameObject.SetActive(true);
+            birthdayText.gameObject.SetActive(true);
+            birthdayText.text = userProfile.Birthday;
+
+            locationHeaderText.gameObject.SetActive(true);
+            locationText.gameObject.SetActive(true);
+            locationText.text = userProfile.Location;
         }
         else
         {
+            sloganText.gameObject.SetActive(true);
             sloganText.text = userProfile.Note;
+            
             networkContentRectTransform.parent.gameObject.SetActive(false);
-        }
 
-        birthdayText.text = userProfile.Birthday;
-        locationText.text = userProfile.Location;
+            birthdayHeaderText.gameObject.SetActive(false);
+            birthdayText.gameObject.SetActive(false);
+
+            locationHeaderText.gameObject.SetActive(false);
+            locationText.gameObject.SetActive(false);
+        }
 
         galleryImagesHandler.UpdateGallery(userProfile.Gallery);
     }
