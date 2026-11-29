@@ -12,8 +12,11 @@ public class ProfileManager : MonoBehaviour
     [SerializeField] private Button returnButton;
     [SerializeField] private Image profileImage;
     [SerializeField] private TextMeshProUGUI profileAlbumText;
+
+    [SerializeField] private TextMeshProUGUI fullNameText;
     [SerializeField] private GameObject networkPrefab;
     [SerializeField] private RectTransform networkContentRectTransform;
+    [SerializeField] private TextMeshProUGUI sloganText;
     [SerializeField] private TextMeshProUGUI birthdayText;
     [SerializeField] private TextMeshProUGUI locationText;
 
@@ -76,15 +79,26 @@ public class ProfileManager : MonoBehaviour
         int photoCount = userProfile.Gallery?.SpriteList?.Count ?? 0;
         profileAlbumText.text = $"Photo Album ({photoCount})";
 
-        for (int i = networkContentRectTransform.childCount - 1; i >= 0; i--)
-        {
-            Destroy(networkContentRectTransform.GetChild(i).gameObject);
-        }
+        fullNameText.text = userProfile.RealName;
 
-        foreach (string n in userProfile.Networks)
+        if (userProfile.Networks.Count > 0)
         {
-            TextMeshProUGUI network = Instantiate(networkPrefab, networkContentRectTransform).GetComponent<TextMeshProUGUI>();
-            network.text = n;
+            for (int i = networkContentRectTransform.childCount - 1; i >= 0; i--)
+            {
+                Destroy(networkContentRectTransform.GetChild(i).gameObject);
+            }
+
+            foreach (string n in userProfile.Networks)
+            {
+                TextMeshProUGUI network = Instantiate(networkPrefab, networkContentRectTransform).GetComponent<TextMeshProUGUI>();
+                network.text = n;
+            }
+            sloganText.gameObject.SetActive(false);
+        }
+        else
+        {
+            sloganText.text = userProfile.Note;
+            networkContentRectTransform.parent.gameObject.SetActive(false);
         }
 
         birthdayText.text = userProfile.Birthday;
