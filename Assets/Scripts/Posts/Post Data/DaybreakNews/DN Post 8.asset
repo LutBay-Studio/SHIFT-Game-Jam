@@ -22,17 +22,22 @@ MonoBehaviour:
 
       The
       Office of Community Services announced Monday that its Neighborhood Liaison
-      program will expand to every district.
+      program will expand to every section.
 
       Volunteers will check in with
-      residents, share local updates, and report neighborhood concerns to district
-      offices. Applicants must complete a short orientation before receiving their
-      city identification.
+      residents, share local updates, and report neighborhood concerns to SOLAR outpost.
+      Applicants must complete a short orientation before receiving their city identification.
 
 
-      Applications are open until November 30.'
+      Applications
+      are open until November 30.'
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   postLikes: []
-  commentsList: []
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}

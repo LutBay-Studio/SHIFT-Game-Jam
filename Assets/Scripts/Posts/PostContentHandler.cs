@@ -1,9 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Windows;
 
 public class PostContentHandler : MonoBehaviour
 {
@@ -18,6 +20,10 @@ public class PostContentHandler : MonoBehaviour
 
     [SerializeField] private GameObject commentPrefab;
     [SerializeField] private RectTransform commentsPanelRectTransform;
+
+    private static readonly Regex TagRegex = new Regex(@"(?<!\S)[@#]\w+", RegexOptions.Compiled);
+
+    public static string LinkifyTags(string input) => TagRegex.Replace(input, "<link=\"$0\">$0</link>");
 
     [ContextMenu("Update Post")]
     private void UpdatePost()
@@ -40,12 +46,13 @@ public class PostContentHandler : MonoBehaviour
         userIconImage.sprite = postData.MainUserIcon;
         usernameText.text = $"<link=\"{postData.MainUserName}\">{postData.MainUserName}</link> ";
 
-        string contentText = $"{postData.MainPostContentText}\n";
+        string contentText = $"{postData.MainPostContentText}";
 
-        foreach (string s in postData.MainPostTags)
-        {
-            contentText += $"<link=\"{s}\">{s}</link> ";
-        }
+        //foreach (string s in postData.MainPostTags)
+        //{
+        //    contentText += s;
+        //}
+        contentText = LinkifyTags(contentText);   
 
         // Style the links in the string first, then assign once.
         if (postContentText.TryGetComponent(out HyperlinkTextUpdateHandler linkStyler))
@@ -64,9 +71,9 @@ public class PostContentHandler : MonoBehaviour
         likeText.text = count switch
         {
             0 => "Be the first to like this!",
-            1 => $"<link=\"{likeList[0]}\">{likeList[0]} </link> liked this!",
-            2 => $"<link=\"{likeList[0]}\">{likeList[0]} </link> and <link=\"{likeList[1]}\">{likeList[1]} </link> liked this!",
-            _ => $"<link=\"{likeList[0]}\">{likeList[0]} </link>, <link=\"{likeList[1]}\">{likeList[1]} </link> and {count - 2} others liked this!"
+            1 => $"<link=\"{likeList[0]}\">{likeList[0]}</link> liked this!",
+            2 => $"<link=\"{likeList[0]}\">{likeList[0]}</link> and <link=\"{likeList[1]}\">{likeList[1]}</link> liked this!",
+            _ => $"<link=\"{likeList[0]}\">{likeList[0]}</link>, <link=\"{likeList[1]}\">{likeList[1]}</link> and {count - 2} others liked this!"
         };
 
         for (int i = 0; i < commentsPanelRectTransform.childCount; i++)

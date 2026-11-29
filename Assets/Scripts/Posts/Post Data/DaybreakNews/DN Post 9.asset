@@ -21,9 +21,9 @@ MonoBehaviour:
       </b>
 
       Residents
-      can update their Resident Connect profiles at any Zama district service desk
-      through Friday. Updated information helps ensure city notices and emergency
-      alerts reach the correct address. Walk-ins are welcome.'
+      can update their Resident Connect profiles at any Zama SOLAR outpost through
+      Friday. Updated information helps ensure city notices and emergency alerts
+      reach the correct address. Walk-ins are welcome.'
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

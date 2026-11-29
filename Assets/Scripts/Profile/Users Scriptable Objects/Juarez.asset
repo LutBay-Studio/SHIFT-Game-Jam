@@ -10,13 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 41662fd8e57ac13449c35184eeafd63d, type: 3}
-  m_Name: ChildhoodFriend
+  m_Name: Juarez
   m_EditorClassIdentifier: Assembly-CSharp::UserInfo
   isNPC: 1
-  userName: '@ChildhoodFriend'
+  userName: '@Juarez'
+  realName: Juarez de la Cruz
+  profileNote: 
   userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  isOnline: 0
+  isOnline: 1
   networksList: []
   birthdayDate: 
-  location: 
+  location: Sector B1, City of Zama
   galleryData: {fileID: 0}

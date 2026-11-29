@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -16,8 +17,9 @@ public class CommentContentHandler : MonoBehaviour
         string content = commentContent;
         foreach (string s in tags)
         {
-            content += $" <link=\"{s}\">{s}</link>";
+            content += s;
         }
+        Regex.Replace(content, @"[@#]\S+", "<link=\"$0\">$0</link>");
 
         // If the comment text has a HyperlinkTextUpdateHandler, style the links before assigning.
         // Otherwise the links are left unstyled.

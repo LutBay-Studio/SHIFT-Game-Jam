@@ -14,12 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    postText: HEY <link=@Estelle>@Estelle</link> <link=#RememberWhen>#RememberWhen</link>
-      We talk about some conspiracy theories that helios sect is enforces us to be
-      this kind of woman? remember you get so scared when u thought helios will get
-      you if you say you like me???
+    postText: HEY @KissNEstelle #RememberWhen We talk about some conspiracy theories
+      that helios sect is enforces us to be this kind of woman? remember you get
+      so scared when u thought helios will get you if you say you like me??? #Memories
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#RememberWhen'
+    - '#Memories'
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postText: 
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
-  postLikes: []
-  commentsList: []

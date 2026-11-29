@@ -20,7 +20,7 @@ MonoBehaviour:
       of money from the lottery nearly got their life changed to un-life! \nThey
       were attacked by a group of presumed terrorists as they were walking outside
       of the lottery building with their earnings?? IN CASH?? \nThankfully they managed
-      to dial 999 and got in hold of the ServeAlliance which even sent the military
+      to dial 999 and got in hold of the ServeAlliance which even sent the SOLARs
       to take care of the assailants just a mere 23 seconds after the call!? What
       ungodly speed!\n---------------------------------------------------------------------------------------------------\nAs
       the SUN sets it focuses its light on the moon to reflect back to us.\_\nKeep
@@ -30,4 +30,14 @@ MonoBehaviour:
     postTags: []
     postSprite: {fileID: 0}
   postLikes: []
-  commentsList: []
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}
+  - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e59463827d3e8a4e9685af466b2c5c2, type: 3}
+  m_Name: HS Post 4
+  m_EditorClassIdentifier: Assembly-CSharp::PostData
+  mainPost:
+    userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postText: 'ATTENTION: Sections B0-C3 will be offline on Tuesday 10AM-1PM for
+      routine maintenance. Citizens are requested to keep the area clear.'
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList: []

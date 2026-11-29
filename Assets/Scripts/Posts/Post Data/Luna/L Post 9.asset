@@ -15,7 +15,7 @@ MonoBehaviour:
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     postText: "Jazz \U0001F3B7\U0001F3BA always make me melancholic. So bittersweet.
-      \U0001F972"
+      \U0001F972 #Classic #Jazz #Chill "
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - '#Classic'

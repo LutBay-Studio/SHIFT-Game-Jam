@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: Made a new playlist for the road trip!! Mostly pop, a little jazz,
-      and whatever else sounds good.
+    postText: 'Made a new playlist for the road trip!! Mostly pop, a little jazz,
+      and whatever else sounds good. #Music '
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - '#Music'

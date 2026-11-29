@@ -14,10 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: "<link=#RememberWhen>#RememberWhen</link> \u23EA\U0001F4F8 we drinked
-      iced coffee in the middle of a rainstorm with this biatch @Estrelle while we
-      listen to music\U0001F3A7\u2728. remember when you laugh so hardd you coffee
-      spew coffee everywhere?!?"
+    postText: "#RememberWhen \u23EA\U0001F4F8 we drinked iced coffee in the middle
+      of a rainstorm with this biatch @KissNEstelle while we listen to music\U0001F3A7\u2728.
+      remember when you laugh so hardd you coffee spew coffee everywhere?!? #Music"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - '#Music'

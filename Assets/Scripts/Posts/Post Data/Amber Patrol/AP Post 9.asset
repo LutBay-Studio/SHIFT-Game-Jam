@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
-    postText: "\U0001FAE1 LOOK AT WHAT A LITTLE ORDER CAN DO! Another district reports
-      record-low street crime following the installation of additional monitoring
-      stations. Meanwhile, the usual privacy activists are crying about \"cONsTaNt
-      obSeRVaTiOn.\" Sorry, but we'd rather have cameras than criminals running our
-      city of Zama! THANK YOU, HELIOS! \U0001F6E1\uFE0F\U0001F44F"
+    postText: "\U0001FAE1 LOOK AT WHAT A LITTLE ORDER CAN DO! Another section reports
+      record-low street crime following the installation of additional SOLAR outposts.
+      Meanwhile, the usual privacy activists are crying about \"cONsTaNt obSeRVaTiOn.\"
+      Sorry, but we'd rather have cameras than criminals running our city of Zama!
+      THANK YOU, HELIOS! \U0001F6E1\uFE0F\U0001F44F"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

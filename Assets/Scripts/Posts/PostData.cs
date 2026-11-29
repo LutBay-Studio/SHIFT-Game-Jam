@@ -47,4 +47,15 @@ public class PostData : ScriptableObject
     public string CommentContentText(int index) { return commentsList[index].postText; }
     public string[] CommentTags(int index) { return commentsList[index].postTags; }
     public Sprite CommentSprite(int index) { return commentsList[index].postSprite; }
+
+
+    [ContextMenu("Add Tags to Post Content Text")]
+    private void AddTagsToText()
+    {
+        foreach (string s in mainPost.postTags)
+        {
+            mainPost.postText += s + " ";
+        }
+    }
+
 }

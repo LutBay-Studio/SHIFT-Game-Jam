@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    postText: "<link=@Estelle>@Estelle</link>\U0001F618 just got me a vinyl of my
-      favorite blues artist! Best gift ever!!\U0001F381"
+    postText: "@KissNEstelle\U0001F618 just got me a vinyl of my favorite blues artist!
+      Best gift ever!!\U0001F381 #Classic #Vinyl "
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - '#Classic'

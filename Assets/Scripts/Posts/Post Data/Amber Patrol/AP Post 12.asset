@@ -15,7 +15,7 @@ MonoBehaviour:
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
     postText: " Another day, another so-called \"independent journalist\" spreading
-      unverified nonsense about the State's community programs. Maybe try reporting
+      unverified nonsense about out City's community programs. Maybe try reporting
       actual news instead of manufacturing outrage for clicks? Daybreak has the facts.
       These underground rumor mills have NOTHING. Check your sources, people!\U0001F4F0"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}

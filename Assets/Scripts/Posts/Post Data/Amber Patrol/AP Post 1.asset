@@ -15,19 +15,17 @@ MonoBehaviour:
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
     postText: "BREAKING : While YOU were busy working hard and paying your civic
-      dues, radical \"Freedom Fighter\" thugs were caught vandalizing a Sector 7
+      dues, radical \"Freedom Fighter\" thugs were caught vandalizing a Sector G
       relay tower! These basement-dwelling parasites hate order, hate safety, and
       hate YOU. If you don't want our streets turning into a lawless wasteland, report
       suspicious neighbors IMMEDIATELY. Silence is treason! \U0001F694\U0001F525"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
-  postLikes:
-  - {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+  postLikes: []
   commentsList:
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    postText: This is really cool
+  - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postText: 
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
-    postTags:
-    - '#RememberWhen'
+    postTags: []
     postSprite: {fileID: 0}

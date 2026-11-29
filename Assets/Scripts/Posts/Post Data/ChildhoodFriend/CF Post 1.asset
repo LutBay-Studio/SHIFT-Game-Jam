@@ -14,11 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: "I\u2019ll always be there to pick you up <link=@Estelle>@Estelle</link>.
-      Love you!\n<link=#Throwback>#Throwback</link> to the good times with Milk and
-      Cookies on Christmas! <link=#RememberWhen>#RememberWhen</link>"
+    postText: '#Throwback to the good times with Milk and Cookies on Christmas! #RememberWhen'
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags:
+    - '#RememberWhen'
+    - '#Throwback'
+    postSprite: {fileID: 0}
+  postLikes: []
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postText: 
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
-  postLikes: []
-  commentsList: []
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}

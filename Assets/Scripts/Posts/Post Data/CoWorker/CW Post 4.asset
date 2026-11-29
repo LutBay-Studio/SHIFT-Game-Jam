@@ -14,12 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 244984f1745510a43a2f9d66240b92d2, type: 2}
-    postText: Found this old Betty Boop animation with Cab Calloway performing "St.
-      James Infirmary Blues." A little piece of media history worth preserving!
+    postText: 'Found this old Betty Boop animation with Cab Calloway performing "St.
+      James Infirmary Blues." A little piece of media history worth preserving! #Vinyl
+      #Music '
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:
     - '#Vinyl'
     - '#Music'
     postSprite: {fileID: 0}
   postLikes: []
-  commentsList: []
+  commentsList:
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postText: 
+    tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
+    postTags: []
+    postSprite: {fileID: 0}

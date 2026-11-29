@@ -9,6 +9,8 @@ public class UserInfo : ScriptableObject
     [Header("User Settings")]
     [SerializeField] private bool isNPC = true;
     [SerializeField] private string userName;
+    [SerializeField] private string realName;
+    [SerializeField] private string profileNote;
     [SerializeField] private Sprite userIcon;
     [SerializeField] private bool isOnline;
     public event Action<UserInfo> OnOnlineStatusChanged;
@@ -29,6 +31,26 @@ public class UserInfo : ScriptableObject
         get
         {
             return userName;
+        }
+    }
+    /// <summary>
+    /// The display real name of this user.
+    /// </summary>
+    public string RealName
+    {
+        get
+        {
+            return realName;
+        }
+    }
+    /// <summary>
+    /// The display profile note of this user.
+    /// </summary>
+    public string Note
+    {
+        get
+        {
+            return profileNote;
         }
     }
 
