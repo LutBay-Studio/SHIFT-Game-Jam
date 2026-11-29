@@ -15,9 +15,9 @@ public struct ChatEntry
 [System.Serializable]
 public struct MessageEntry
 {
-    public string abbreviatedMessage;
     [TextArea(3, 10)]
     public string message;
+    public string abbreviatedMessage;
 }
 #endregion
 

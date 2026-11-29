@@ -121,6 +121,6 @@ public class ProfileManager : MonoBehaviour
             locationText.gameObject.SetActive(false);
         }
 
-        galleryImagesHandler.UpdateGallery(userProfile.Gallery);
+        galleryImagesHandler.ShowGallery(userProfile.UserName);
     }
 }

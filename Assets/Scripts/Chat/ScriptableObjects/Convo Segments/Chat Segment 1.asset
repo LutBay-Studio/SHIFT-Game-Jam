@@ -13,48 +13,83 @@ MonoBehaviour:
   m_Name: Chat Segment 1
   m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
   chatEntries:
-  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - abbreviatedMessage: Hey
-      message: Hey Hey Listen
-    typingStartDelay: 3
+    - message: "Happy anniversary! or should I say, death-versary? is that a thing?
+        I feel like that\u2019s a thing."
+      abbreviatedMessage: Happy
+    typingStartDelay: 0
     postMessageWait: 0
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: What? Who is this?
+      abbreviatedMessage: What-
+    typingStartDelay: 3
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "I\u2019ll give you a hint. my name rhymes with Tuna."
+      abbreviatedMessage: Tuna...
+    typingStartDelay: 3
+    postMessageWait: 2
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 1
     messageEntries:
-    - abbreviatedMessage: Bitch
-      message: Bitch shut up!
-    - abbreviatedMessage: Fuck
-      message: The fuck you want!?
-    - abbreviatedMessage: '*IGNORE*'
-      message: ...
+    - message: 'What the fuck? is this some kind of sick joke? '
+      abbreviatedMessage: 'What the fuck? is this some kind of sick joke? '
+    - message: "Whoever this is, this isn\u2019t funny."
+      abbreviatedMessage: "Whoever this is, this isn\u2019t funny."
+    - message: "I\u2019m reporting this to the Helios Sect."
+      abbreviatedMessage: "I\u2019m reporting this to the Helios Sect."
     typingStartDelay: 3
     postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - abbreviatedMessage: 
-      message: Hey I just want to tell you to fuck off.
-    - abbreviatedMessage: 
-      message: Many things, but would settle for you to die.
-    - abbreviatedMessage: 
-      message: BITCH LISTEN TO ME WHEN I AM TALKING TO YOU!
+    - message: You tell me Ellie baby. You always did love the macabre - maybe your
+        favorite girl back from the dead would make a great headline for you?
+      abbreviatedMessage: You tell me Ellie baby. You always did love the macabre
+        - maybe your favorite girl back from the dead would make a great headline
+        for you?
+    - message: Is it not? I always thought Tuna was also a pretty cute name. You
+        could be my Mackerel, and I could be your Tuna ;) (Do mackerel and tuna even
+        swim together?)
+      abbreviatedMessage: Is it not? I always thought Tuna was also a pretty cute
+        name. You could be my Mackerel, and I could be your Tuna ;) (Do mackerel
+        and tuna even swim together?)
+    - message: "Whoa hey now, aren\u2019t we jumping the gun a little quick? I thought
+        I was the impulsive one :( Then again - I guess being a little tattletale
+        works for my little nerd too."
+      abbreviatedMessage: "Whoa hey now, aren\u2019t we jumping the gun a little
+        quick? I thought I was the impulsive one :( Then again - I guess being a
+        little tattletale works for my little nerd too."
     typingStartDelay: 3
     postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - abbreviatedMessage: 
-      message: I need you to go here now
+    - message: 
+      abbreviatedMessage: 
+    - message: Yes. Large Tunas often hunt and eat mackerel.
+      abbreviatedMessage: Yes. Large Tunas often hunt and eat mackerel.
+    - message: 
+      abbreviatedMessage: 
     typingStartDelay: 3
-    postMessageWait: 1.5
-  - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - abbreviatedMessage: 
-      message: -THIS ACCOUNT HAS BEEN RESTRICTED FORM SENDING CHAT MESSAGES DUE TO
-        VIOLATING PLATFORM POLOCIES-
-    typingStartDelay: 0
-    postMessageWait: 5
-  completeConvoEventId: Intro Done
+    - message: 
+      abbreviatedMessage: 
+    - message: "Oh, well damn. I didn\u2019t mean it like that, but aren\u2019t you
+        just my nerdy little ball of information still?"
+      abbreviatedMessage: "Oh, well damn. I didn\u2019t mean it like that, but aren\u2019t
+        you just my nerdy little ball of information still?"
+    - message: 
+      abbreviatedMessage: 
+    typingStartDelay: 3
+    postMessageWait: 2
+  completeConvoEventId: Intro2Dialogue

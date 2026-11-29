@@ -85,6 +85,7 @@ public class ChatManager : MonoBehaviour
     #region Private Methods
     /// <summary>
     /// Plays through every entry of the current chat, handling player choices, typing delays and message spawning.
+    /// Entries that have no message for the current branch are skipped instantly.
     /// </summary>
     private IEnumerator ChatSequence()
     {
@@ -98,6 +99,21 @@ public class ChatManager : MonoBehaviour
                 continue;
             }
 
+            // Decide whether this entry plays on the current branch BEFORE anything else,
+            // so a skipped entry never waits for focus, flags unread or spawns a prefab.
+            MessageEntry messageEntry = default;
+            if (chatEntry.needsPlayerInput)
+            {
+                if (!HasAnyOption(chatEntry.messageEntries))
+                {
+                    continue; // no options on this branch, skip
+                }
+            }
+            else if (!TryResolveMessage(chatEntry.messageEntries, out messageEntry))
+            {
+                continue; // no line for this branch, skip
+            }
+
             // Player-side messages only play while this window is focused.
             // NPC messages never wait.
             bool isPlayerMessage = chatEntry.needsPlayerInput
@@ -108,7 +124,6 @@ public class ChatManager : MonoBehaviour
                 yield return new WaitUntil(() => IsFocused);
             }
 
-            MessageEntry messageEntry;
             if (chatEntry.needsPlayerInput)
             {
                 selectedOption = -1;
@@ -118,10 +133,7 @@ public class ChatManager : MonoBehaviour
                 lastPlayerChoice = selectedOption;
                 messageEntry = chatEntry.messageEntries[selectedOption];
             }
-            else
-            {
-                messageEntry = ResolveNpcMessage(chatEntry.messageEntries);
-            }
+
             GameObject chatMessage = Instantiate(chatEntryPrefab, chatRectTransform);
             ChatMessageHandler messageHandler = chatMessage.GetComponent<ChatMessageHandler>();
             messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry);
@@ -165,32 +177,57 @@ public class ChatManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Picks which NPC message variant to use based on the player's last choice.
+    /// Picks which message variant to use based on the player's last choice.
+    /// A single variant is treated as a shared line. A variant that is missing or blank
+    /// means this branch has no line here, so the entry should be skipped.
     /// </summary>
     /// <param name="entries">The message variants available for this entry.</param>
-    /// <returns>The message entry matching the last player choice, clamped to the valid range.</returns>
-    private MessageEntry ResolveNpcMessage(MessageEntry[] entries)
+    /// <param name="result">The chosen message entry, if one exists.</param>
+    /// <returns>True if there is a message to play, false if the entry should be skipped.</returns>
+    private bool TryResolveMessage(MessageEntry[] entries, out MessageEntry result)
     {
         if (entries.Length == 1)
         {
-            return entries[0];
+            result = entries[0]; // shared line, no variation
         }
-        if (lastPlayerChoice >= entries.Length)
+        else if (lastPlayerChoice < entries.Length)
         {
-            Debug.LogWarning($"NPC entry has {entries.Length} variants but player chose {lastPlayerChoice}. Clamping.", this);
+            result = entries[lastPlayerChoice];
         }
-        return entries[Mathf.Clamp(lastPlayerChoice, 0, entries.Length - 1)];
+        else
+        {
+            result = default; // array shorter than the choice index, this branch has ended
+            return false;
+        }
+        return !string.IsNullOrWhiteSpace(result.message);
     }
 
     /// <summary>
-    /// Enables one option button per message entry and sets each button's label.
+    /// Checks whether at least one option has a message to offer.
+    /// </summary>
+    /// <param name="entries">The message entries to check.</param>
+    /// <returns>True if any option is non-blank.</returns>
+    private bool HasAnyOption(MessageEntry[] entries)
+    {
+        for (int i = 0; i < optionButtons.Length && i < entries.Length; i++)
+        {
+            if (!string.IsNullOrWhiteSpace(entries[i].message))
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /// <summary>
+    /// Enables one option button per non-blank message entry and sets each button's label.
     /// </summary>
     /// <param name="entries">The message entries to offer as options.</param>
     private void ShowOptions(MessageEntry[] entries)
     {
         for (int i = 0; i < optionButtons.Length; i++)
         {
-            bool active = i < entries.Length;
+            bool active = i < entries.Length && !string.IsNullOrWhiteSpace(entries[i].message);
             optionButtons[i].gameObject.SetActive(active);
             if (active)
             {

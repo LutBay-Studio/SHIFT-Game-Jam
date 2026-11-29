@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
+  m_Name: Chat Segment 3
+  m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
+  chatEntries:
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Okay...\u201DLuna\u201D, What do you want?"
+      abbreviatedMessage: "Okay...\u201DLuna\u201D, What do you want?"
+    typingStartDelay: 0
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: So skeptical~ Still got that notch between your brows from all that
+        stress?
+      abbreviatedMessage: So skeptical~ Still got that notch between your brows from
+        all that stress?
+    typingStartDelay: 3
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: 'Answer me. '
+      abbreviatedMessage: 'Answer me. '
+    typingStartDelay: 1
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: 'Okay, okay. So testy. '
+      abbreviatedMessage: 'Okay, okay. So testy. '
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "I\u2019m sorry it took me so long to message you again, but I\u2019m
+        trying to tell you now. I\u2019m not dead. "
+      abbreviatedMessage: "I\u2019m sorry it took me so long to message you again,
+        but I\u2019m trying to tell you now. I\u2019m not dead. "
+    typingStartDelay: 3
+    postMessageWait: 2
+  completeConvoEventId: Intro4Dialogue
