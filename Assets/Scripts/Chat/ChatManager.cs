@@ -30,6 +30,9 @@ public class ChatManager : MonoBehaviour
     [SerializeField] private RectTransform chatRectTransform;
     [SerializeField] private Button[] optionButtons;
 
+    [SerializeField] private GameObject chatFlaggedPrefab;
+    [SerializeField] private GameObject offlinePrefab;
+
     // Fires with true when an unread message appears, false when it is cleared.
     public event System.Action<bool> OnUnreadChanged;
 
@@ -134,23 +137,31 @@ public class ChatManager : MonoBehaviour
                 messageEntry = chatEntry.messageEntries[selectedOption];
             }
 
-            GameObject chatMessage = Instantiate(chatEntryPrefab, chatRectTransform);
-            ChatMessageHandler messageHandler = chatMessage.GetComponent<ChatMessageHandler>();
-            messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry);
-
-            // New NPC message appeared while the player isn't looking at this chat
-            if (!isPlayerMessage && !IsFocused)
+            if (chatEntry.userInfo.RealName == "System")
             {
-                SetUnread(true);
+                GameObject flagged = Instantiate(chatFlaggedPrefab, chatRectTransform);
+            }
+            else
+            {
+                GameObject chatMessage = Instantiate(chatEntryPrefab, chatRectTransform);
+                ChatMessageHandler messageHandler = chatMessage.GetComponent<ChatMessageHandler>();
+                messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry);
+
+                // New NPC message appeared while the player isn't looking at this chat
+                if (!isPlayerMessage && !IsFocused)
+                {
+                    SetUnread(true);
+                }
+
+                if (!chatEntry.needsPlayerInput)
+                {
+                    yield return new WaitForSeconds(chatEntry.typingStartDelay);
+                }
+                isTypingMessage = true; // set before starting, avoids any race with the callback
+                messageHandler.StartTypingSequence();
+                yield return new WaitUntil(() => !isTypingMessage);
             }
 
-            if (!chatEntry.needsPlayerInput)
-            {
-                yield return new WaitForSeconds(chatEntry.typingStartDelay);
-            }
-            isTypingMessage = true; // set before starting, avoids any race with the callback
-            messageHandler.StartTypingSequence();
-            yield return new WaitUntil(() => !isTypingMessage);
             yield return new WaitForSeconds(chatEntry.postMessageWait);
         }
         EventsManager.Instance.TriggerCustomEvent(currentChat.CompleteConvoEventId);
@@ -314,4 +325,9 @@ public class ChatManager : MonoBehaviour
         return chatHeaderText;
     }
     #endregion
+
+    public void SpawnOfflineMessage()
+    {
+        GameObject offline = Instantiate(offlinePrefab, chatRectTransform);
+    }
 }

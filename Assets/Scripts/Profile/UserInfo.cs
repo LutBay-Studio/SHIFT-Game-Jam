@@ -20,6 +20,8 @@ public class UserInfo : ScriptableObject
     [SerializeField] private string location;
 
     [SerializeField] private GalleryData galleryData;
+
+    [SerializeField] private Color customTextColor = Color.black;
     #endregion
 
     #region Public API
@@ -31,6 +33,13 @@ public class UserInfo : ScriptableObject
         get
         {
             return userName;
+        }
+    }
+    public Color CustomTextColor
+    {
+        get
+        {
+            return customTextColor;
         }
     }
     /// <summary>

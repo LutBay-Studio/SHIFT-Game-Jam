@@ -123,6 +123,7 @@ public class ChatsListHandler : MonoBehaviour
     {
         views[npc].UpdateStatus(GetStatusColor(npc));
         chatWindows[npc].GetComponent<ChatManager>().GetChatIndicator().color = GetStatusColor(npc);
+        if(npc.OnlineStatus == false)chatWindows[npc].GetComponent<ChatManager>().SpawnOfflineMessage();
         MoveToCorrectList(npc);
     }
 

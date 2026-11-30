@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,6 +12,7 @@ public class ChatMessageHandler : MonoBehaviour
     private TextMeshProUGUI messageText;
     private string userName;
     private string message;
+    private Color usernameColor = Color.black;
     #endregion
 
     #region Private Methods
@@ -20,7 +22,7 @@ public class ChatMessageHandler : MonoBehaviour
     private IEnumerator TypingSequence()
     {
         messageText.maxVisibleCharacters = 0;
-        string totalMessage = $"<b>{userName}: </b>{message}";
+        string totalMessage = $"<b><color=#{usernameColor.ToHexString()}>{userName}: </color></b>{message}";
         messageText.text = totalMessage;
         int usernameCharacterCount = userName.Length + 2;
         messageText.maxVisibleCharacters = usernameCharacterCount;
@@ -47,7 +49,8 @@ public class ChatMessageHandler : MonoBehaviour
     {
         messageText = GetComponent<TextMeshProUGUI>();
         userName = userInfo.UserName;
-        messageText.text = $"<b>{userName}</b><i> is typing...</i>";
+        usernameColor = userInfo.CustomTextColor;  
+        messageText.text = $"<b><color=#{usernameColor.ToHexString()}>{userName}: </color></b><i> is typing...</i>";
         message = messageEntry.message;
     }
 
