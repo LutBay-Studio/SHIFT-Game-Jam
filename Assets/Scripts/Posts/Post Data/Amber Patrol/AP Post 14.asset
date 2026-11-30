@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: June 13
     postText: "Funny how these so-called freedom advocates always seem to have something
       to say about Zama but NEVER offer anything useful in return. No safety plan,
       no community program, no solutions. Just complaints, excuses, and anonymous

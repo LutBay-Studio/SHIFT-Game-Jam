@@ -31,8 +31,8 @@ MonoBehaviour:
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
     postDate: 
-    postText: Gosh i remember my husband taking that photo. @OverTheLuna dont u miss
-      times like this? Please come back home dear?
+    postText: Gosh i remember my husband taking that photo. dont u miss times like
+      this?
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

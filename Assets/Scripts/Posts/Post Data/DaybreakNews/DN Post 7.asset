@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: efe88317c7c1b0d4f90619645d0357db, type: 2}
-    postDate: april 13
+    postDate: April 13
     postText: '<b>
 
       Resident Connect Profile Reminder

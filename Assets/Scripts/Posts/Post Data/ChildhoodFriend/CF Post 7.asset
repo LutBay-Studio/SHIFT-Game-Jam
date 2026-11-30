@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postDate: 
+    postDate: October 19
     postText: "@KissNEstelle @OverTheLuna Found this cute little jazz bar \U0001F3B7\U0001F3B7downtown.
       We HAVE to check it out sometime! Drinks on me this Friday? \U0001F942 #Jazz
       #Chill "
