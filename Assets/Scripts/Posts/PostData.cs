@@ -5,6 +5,7 @@ using UnityEngine;
 public struct PostContent
 {
     public UserInfo userInfo;
+    public string postDate;
     [TextArea(3, 10)]
     public string postText;
     [SerializeField] private DropdownOptions tagOptions;
