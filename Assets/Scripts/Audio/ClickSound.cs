@@ -1,6 +1,5 @@
-using UnityEditor.Timeline.Actions;
+
 using UnityEngine;
-using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 
 public class ClickSound : MonoBehaviour
