@@ -1,0 +1,1024 @@
+fileFormatVersion: 2
+guid: 70598a7b80d04924597baf56aa034f3d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 900
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 22, z: 22, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9366c1682e24a42b79ba7f63094033
+      internalID: -589399035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 900
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 22, z: 22, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64611b5c0489ec4890fd1eda4d4435b
+      internalID: 1666071375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 960
+        width: 50
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3edd123437ee0294abd3dae4787e4bfb
+      internalID: 1610637121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_3
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 954
+        width: 70
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ec9a5a6c4f1e544883912a0c08eb15
+      internalID: 1620833253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_4
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 952
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84be3da4d3bb9634083e86a2a04a77f5
+      internalID: -821662761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_5
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 952
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6028aa11b66429945afe632ebc43c223
+      internalID: 1385419839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_8
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 890
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e00e2f072799824e9bf6295820aca1c
+      internalID: 708529762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_9
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 878
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9f6896058b72242a02d64fdb35cee1
+      internalID: -915347931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_10
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 876
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 115e1dbeaac333946b71a9580d26912e
+      internalID: 633662665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_11
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 870
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d072bfce97832134aa0bc5389bf9ae23
+      internalID: -1054624565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_14
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 874
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a654bbcdbe6e2445b2c0b2d4b16883d
+      internalID: -1262583695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_21
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 796
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 22, z: 22, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ba956e7e603244592a7e659bb5eda3
+      internalID: 986950610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_22
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 796
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 22, z: 22, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbfbc6eeeb0cf1b459c5c08d20f8b725
+      internalID: -1127976690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_23
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 794
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2606700f6368c84c8df69e9bd558887
+      internalID: 1854983418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 536
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210aecca0b129b44690a2938a9ebbef3
+      internalID: -811245138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_25
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 804
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d7940dd7b3d96459ece626504bfa39
+      internalID: 241807263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 85, y: 85, z: 85, w: 85}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c99e1440060f426409428eec3664853d
+      internalID: -1562790273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_27
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 716
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9536d169ba32f4792ee3104e82f578
+      internalID: 1257894683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_28
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 717
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3cc9beab813ea48822af7b1dd00430
+      internalID: 1666560205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_29
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 536
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 44, z: 42, w: 44}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa818fcada7c38a45bfa8163d124766c
+      internalID: -1880539293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_30
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 532
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 45, y: 45, z: 45, w: 45}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4ad71a3af38d34dbd8de2338542143
+      internalID: -307145874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_31
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 668
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6462a16130a5d41984fbbb2e8c6bf6
+      internalID: 965198303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_32
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 562
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 44, z: 44, w: 44}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e78289b68b6778419d31ba50b31043d
+      internalID: -451568629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_33
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 628
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88c3307259a051a4a8ba1026cc2383b3
+      internalID: -1921325957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_34
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 628
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e97bd49e48962a4689bf588c81a0a00
+      internalID: -585929445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_35
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 536
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 42, z: 42, w: 42}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f2485b12936bb340b1ad260b4dfe3b5
+      internalID: 397712636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_36
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 630
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6271ecbfdb037504b97b8c4f6be04386
+      internalID: 523402378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_37
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 574
+        width: 96
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786ba8e9555ceff478cdc3a994c6ed42
+      internalID: 2063447732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 524
+        height: 524
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 26, y: 26, z: 23, w: 78}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce9c326562c1ca4fa4b9b1722410493
+      internalID: -2088502639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_39
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 0
+        width: 524
+        height: 524
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 24, y: 25, z: 21, w: 78}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280587de8d8c54b4aa754bcd826f5a59
+      internalID: -374862312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_40
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 424
+        width: 140
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 46, y: 46, z: 46, w: 46}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe5501589ad936459e7b8e3411fba6a
+      internalID: 603443615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_41
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 416
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 44, z: 44, w: 44}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b79c0bcf970f814098705be4238c023
+      internalID: -1704046404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_42
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1
+        width: 164
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d62096a4469bed42ac76b924fd16fc8
+      internalID: 197066202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_43
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 274
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 45, y: 45, z: 45, w: 45}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7948f17ce8e4542b2726a3fa180fd1
+      internalID: 578282166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_44
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 270
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 44, z: 44, w: 44}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf69707e5a3c6fe4e806fdc38f61908b
+      internalID: 118157908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_45
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 2
+        width: 264
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 88, y: 88, z: 88, w: 88}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d663803fea2f4b347881090e6f597fb8
+      internalID: -1725539654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_46
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 694
+        width: 160
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0b9cb114629b3499e33fa6b89adc6c
+      internalID: -1796569581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_6
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 402
+        width: 406
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 28, y: 28, z: 26, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5c4651968ace946b817ef6ecb1ef76
+      internalID: -632180916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesktopUI_Spritesheet(1024, 512)_7
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 5
+        width: 401
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 22, y: 22, z: 22, w: 22}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a693fb2e7587ce64b82653dc16ecda63
+      internalID: 1540459101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec51e671a593ce54ea2b6e6104175c31
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      DesktopUI_Spritesheet(1024, 512)_0: -589399035
+      DesktopUI_Spritesheet(1024, 512)_1: 1666071375
+      DesktopUI_Spritesheet(1024, 512)_10: 633662665
+      DesktopUI_Spritesheet(1024, 512)_11: -1054624565
+      DesktopUI_Spritesheet(1024, 512)_12: -1295550342
+      DesktopUI_Spritesheet(1024, 512)_13: -157269518
+      DesktopUI_Spritesheet(1024, 512)_14: -1262583695
+      DesktopUI_Spritesheet(1024, 512)_15: 872993411
+      DesktopUI_Spritesheet(1024, 512)_16: -906819727
+      DesktopUI_Spritesheet(1024, 512)_17: 2088192641
+      DesktopUI_Spritesheet(1024, 512)_18: 762026146
+      DesktopUI_Spritesheet(1024, 512)_19: 194083908
+      DesktopUI_Spritesheet(1024, 512)_2: 1610637121
+      DesktopUI_Spritesheet(1024, 512)_20: 1014548953
+      DesktopUI_Spritesheet(1024, 512)_21: 986950610
+      DesktopUI_Spritesheet(1024, 512)_22: -1127976690
+      DesktopUI_Spritesheet(1024, 512)_23: 1854983418
+      DesktopUI_Spritesheet(1024, 512)_24: -811245138
+      DesktopUI_Spritesheet(1024, 512)_25: 241807263
+      DesktopUI_Spritesheet(1024, 512)_26: -1562790273
+      DesktopUI_Spritesheet(1024, 512)_27: 1257894683
+      DesktopUI_Spritesheet(1024, 512)_28: 1666560205
+      DesktopUI_Spritesheet(1024, 512)_29: -1880539293
+      DesktopUI_Spritesheet(1024, 512)_3: 1620833253
+      DesktopUI_Spritesheet(1024, 512)_30: -307145874
+      DesktopUI_Spritesheet(1024, 512)_31: 965198303
+      DesktopUI_Spritesheet(1024, 512)_32: -451568629
+      DesktopUI_Spritesheet(1024, 512)_33: -1921325957
+      DesktopUI_Spritesheet(1024, 512)_34: -585929445
+      DesktopUI_Spritesheet(1024, 512)_35: 397712636
+      DesktopUI_Spritesheet(1024, 512)_36: 523402378
+      DesktopUI_Spritesheet(1024, 512)_37: 2063447732
+      DesktopUI_Spritesheet(1024, 512)_38: -2088502639
+      DesktopUI_Spritesheet(1024, 512)_39: -374862312
+      DesktopUI_Spritesheet(1024, 512)_4: -821662761
+      DesktopUI_Spritesheet(1024, 512)_40: 603443615
+      DesktopUI_Spritesheet(1024, 512)_41: -1704046404
+      DesktopUI_Spritesheet(1024, 512)_42: 197066202
+      DesktopUI_Spritesheet(1024, 512)_43: 578282166
+      DesktopUI_Spritesheet(1024, 512)_44: 118157908
+      DesktopUI_Spritesheet(1024, 512)_45: -1725539654
+      DesktopUI_Spritesheet(1024, 512)_46: -1796569581
+      DesktopUI_Spritesheet(1024, 512)_5: 1385419839
+      DesktopUI_Spritesheet(1024, 512)_6: -632180916
+      DesktopUI_Spritesheet(1024, 512)_7: 1540459101
+      DesktopUI_Spritesheet(1024, 512)_8: 708529762
+      DesktopUI_Spritesheet(1024, 512)_9: -915347931
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
