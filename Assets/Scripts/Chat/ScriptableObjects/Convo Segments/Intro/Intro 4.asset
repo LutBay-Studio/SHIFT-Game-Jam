@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
+  m_Name: Intro 4
+  m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
+  chatEntries:
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "I\u2019ll bite. Why now?"
+      abbreviatedMessage: 
+    typingStartDelay: 0
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: I...
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "I can\u2019t tell you right now. "
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Yeah, sure. I think you mean to say <i>\u201CThere\u2019s no plausible
+        reason for me to actually be messaging you, so let\u2019s get to the part
+        where I fish your credit card information out of you.\u201D</i> right? "
+      abbreviatedMessage: 
+    typingStartDelay: 4
+    postMessageWait: 3
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Estelle, baby girl. If I really was a scammer - I think I\u2019d
+        target someone who doesn\u2019t blow all their paycheck on scented candles
+        and vinyl records."
+      abbreviatedMessage: 
+    typingStartDelay: 4
+    postMessageWait: 3
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: HEY, FUCK OFF. VINYL MAKES THE SOUND WARMER.
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "(^o^) Okay look. I can\u2019t tell you right now, but I can show
+        you. "
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: What does that even mean?
+      abbreviatedMessage: 
+    typingStartDelay: 1.5
+    postMessageWait: 5
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Like I said: I\u2019ll show you. Remember the birthday cake you got
+        me last year? "
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Yeah, what about it?
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Go check on the photo in my gallery.
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  completeConvoEventId: LunaGallery

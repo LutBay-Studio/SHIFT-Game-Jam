@@ -10,90 +10,75 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
-  m_Name: Chat Segment 5
+  m_Name: MorePuzzles
   m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
   chatEntries:
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: What happened to the photo?
+    - message: "Fine. I do like puzzles. What, am I supposed to look through all
+        our photos together and figure out what\u2019s wrong?"
       abbreviatedMessage: 
     typingStartDelay: 0
     postMessageWait: 2
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: I...
+    - message: "No no - nothing like that. I wouldn\u2019t have had enough time to
+        change <i>all</i> our photos silly."
       abbreviatedMessage: 
-    typingStartDelay: 1
-    postMessageWait: 2
+    typingStartDelay: 2
+    postMessageWait: 1
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: "I can\u2019t tell you right now. "
+    - message: "Instead, I\u2019ll give you hints and clues to figure out where to
+        look. And when you finally have all the pieces, it\u2019ll be up to you to
+        piece them together."
       abbreviatedMessage: 
     typingStartDelay: 2
-    postMessageWait: 2
+    postMessageWait: 1
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: "Yeah, sure. I think you mean to say <i>\u201CThere\u2019s no plausible
-        reason for me to actually be messaging you, so let\u2019s get to the part
-        where I fish your credit card information out of you.\u201D</i> right? "
-      abbreviatedMessage: 
-    typingStartDelay: 4
-    postMessageWait: 3
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: "Estelle, baby girl. If I really was a scammer - I think I\u2019d
-        target someone who doesn\u2019t blow all their paycheck on scented candles
-        and vinyl records."
-      abbreviatedMessage: 
-    typingStartDelay: 4
-    postMessageWait: 3
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: HEY, FUCK OFF. VINYL MAKES THE SOUND WARMER.
-      abbreviatedMessage: 
-    typingStartDelay: 2
-    postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: "(^o^) Okay look. I can\u2019t tell you right now, but I can show
-        you. "
-      abbreviatedMessage: 
-    typingStartDelay: 2
-    postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: What does that even mean?
-      abbreviatedMessage: 
-    typingStartDelay: 1.5
-    postMessageWait: 5
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: "Like I said: I\u2019ll show you. Remember the birthday cake you got
-        me last year? "
-      abbreviatedMessage: 
-    typingStartDelay: 2
-    postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    needsPlayerInput: 0
-    messageEntries:
-    - message: Yeah, what about it?
+    - message: More homework?
       abbreviatedMessage: 
     typingStartDelay: 1
     postMessageWait: 1
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: Go check on the photo in my gallery.
+    - message: "Trust me. It\u2019ll be worth it"
       abbreviatedMessage: 
-    typingStartDelay: 2
-    postMessageWait: 2
-  completeConvoEventId: LunaGallery
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Plus you\u2019re the smart one here baby. You got this."
+      abbreviatedMessage: 
+    typingStartDelay: 1.5
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Alright, hit me.
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: 'The first piece of the puzzle is the answer to this riddle:'
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: <b>The age of loss, The age of change, The age of fate - all the same
+        number, for the both of us. What number am I?</b>
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 1
+  completeConvoEventId: First Clue

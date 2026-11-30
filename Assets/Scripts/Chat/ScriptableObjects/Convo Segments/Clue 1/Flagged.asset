@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
+  m_Name: Flagged
+  m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
+  chatEntries:
+  - userInfo: {fileID: 11400000, guid: 905e24dbd9316ec4ebf43ce622f984f2, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: 'System message: ALERT USER, THE ACCOUNT YOU ARE ENGAGED WITH HAS
+        BEEN FLAGGED FOR SUSPICIOUS BEHAVIOR AND WILL BE TERMINATED SHORTLY.'
+      abbreviatedMessage: 
+    typingStartDelay: 0
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Uh oh.
+      abbreviatedMessage: 
+    typingStartDelay: 0.5
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 1
+    messageEntries:
+    - message: What do we do?
+      abbreviatedMessage: What do we do?
+    - message: Uh oh.
+      abbreviatedMessage: Uh oh
+    typingStartDelay: 0.5
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "I\u2019ll figure out a way to contact you later. For now, here\u2019s
+        the next riddle - it\u2019s up to you to find the clues now."
+      abbreviatedMessage: 
+    - message: "Ugh, this is fucking shit but whatever. I\u2019ll figure it out.
+        Here - the next riddle. You\u2019ll have to find the next clue. Don\u2019t
+        forget - Hashtags and tagged people will help you narrow down your search."
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Here\u2019s riddle 2!"
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: <b>Sweet memories, sweet melodies. Let the tune that won my favor
+        serenade you through this night of uncertainty in this ward of hues. Let
+        their somber key guide you through this maze, and find your next clues. </b>
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 2
+  completeConvoEventId: ChatFlaggedDone

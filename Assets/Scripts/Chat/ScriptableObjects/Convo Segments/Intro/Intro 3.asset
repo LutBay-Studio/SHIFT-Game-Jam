@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
-  m_Name: Chat Segment 3
+  m_Name: Intro 3
   m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
   chatEntries:
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
