@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postDate: march 03
+    postDate: September 11
     postText: 'Such a fun night! Thank you to everyone who came, you guys made it
       so worth it. Already looking forward to the next one. #Concert #OSC '
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
