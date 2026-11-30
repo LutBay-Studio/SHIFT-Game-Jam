@@ -29,12 +29,34 @@ MonoBehaviour:
       abbreviatedMessage: 
     typingStartDelay: 2
     postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 1
+    messageEntries:
+    - message: 'What do we do now? '
+      abbreviatedMessage: 'What do we do now? '
+    - message: Time to give up.
+      abbreviatedMessage: Time to give up.
+    typingStartDelay: 2
+    postMessageWait: 2
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: "Fuck. The backdoor method isn\u2019t seamless. Helios might\u2019ve
-        caught on and managed to cut out the data - or it just fucked up on its own.
-        Eitherway, this isn\u2019t going to be enough."
+    - message: "It\u2019s okay, we made contingency plans for this. Check other posts,
+        we hid keys behind certain phrases or words in other people\u2019s posts
+        as a fail safe. you just need to find the right word."
+      abbreviatedMessage: 
+    - message: "Damn baby girl, you\u2019re giving up even faster than usual!"
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 2
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: 
+      abbreviatedMessage: 
+    - message: "Relax. we made contingency plans for this. Check other posts, we
+        hid keys behind certain phrases or words in other people\u2019s posts as
+        a fail safe. you just need to find the right word."
       abbreviatedMessage: 
     typingStartDelay: 2
     postMessageWait: 2
