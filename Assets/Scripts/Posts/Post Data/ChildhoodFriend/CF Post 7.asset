@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postDate: 
     postText: "@KissNEstelle @OverTheLuna Found this cute little jazz bar \U0001F3B7\U0001F3B7downtown.
       We HAVE to check it out sometime! Drinks on me this Friday? \U0001F942 #Jazz
       #Chill "
@@ -24,13 +25,17 @@ MonoBehaviour:
     postSprite: {fileID: 0}
   postLikes: []
   commentsList:
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    postText: 
+  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: 
+    postText: "As much as I want to, gonna have to pass on this one :( I\u2019m currently
+      busy right now."
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    postText: 
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: 
+    postText: "What\u2019s the matter, @OverTheLuna? You always find a reason to
+      make yourself available for a concert."
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

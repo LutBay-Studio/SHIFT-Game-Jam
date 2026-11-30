@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: November 05
     postText: "A year after the cowardly downtown bombing, resistance sympathizers
       STILL want you to blame the Helios Sect instead of the violent maniacs who
       planted the explosives! Unbelievable!! \U0001F644 Moving on and trusting the
@@ -25,6 +26,7 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: 
     postText: 
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []

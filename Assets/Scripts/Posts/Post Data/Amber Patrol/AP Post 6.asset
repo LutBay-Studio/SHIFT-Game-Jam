@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: September 29
     postText: "Spotted in Section D: grown adults wearing tinted visors and hoodies
       to dodge facial recognition. Totally normal behavior, right?! \U0001F644 If
       you're covering your face in broad daylight, you belong in a holding cell,

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: March 13
     postText: "Just remembered i saw the @HelioSect Help out that poor dude,they
       were blasting music all of a sudden there\u2019s a fight BUT @HelioSect stopped
       it before he got beaten to death, they saw them in the cameras. They ain\u2019t
@@ -27,7 +28,10 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
-    postText: 
+    postDate: 
+    postText: "Now you understand what Helios Sect is protecting us from what the
+      woke mob calls \u201Cfreedom\u201D? Is the idea of blasting music publicly,
+      free? Acting obnoxious is no excuse to call for such thing as freedom."
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

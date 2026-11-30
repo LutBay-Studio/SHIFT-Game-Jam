@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: November 05
     postText: "Another anniversary, another round of resistance sympathizers trying
       to rewrite what happened downtown. Let's make one thing CLEAR: innocent families
       paid the price for their violence. Maybe instead of questioning the people
