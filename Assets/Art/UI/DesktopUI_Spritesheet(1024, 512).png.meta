@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_0
+      name: TaskBar_Button_Normal
       rect:
         serializedVersion: 2
         x: 4
@@ -119,7 +119,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_1
+      name: TaskBar_Button_Highlight
       rect:
         serializedVersion: 2
         x: 88
@@ -339,7 +339,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_21
+      name: TaskBar_Button_Pressed
       rect:
         serializedVersion: 2
         x: 4
@@ -361,7 +361,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_22
+      name: Taskbar_Button_Notification
       rect:
         serializedVersion: 2
         x: 88
@@ -405,7 +405,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_24
+      name: Profile Photo
       rect:
         serializedVersion: 2
         x: 270
@@ -427,7 +427,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_25
+      name: MenuBar_Button_Normal
       rect:
         serializedVersion: 2
         x: 1422
@@ -449,7 +449,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_26
+      name: Chatbox_Inside
       rect:
         serializedVersion: 2
         x: 0
@@ -471,7 +471,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_27
+      name: MenuBar_Button_Pressed
       rect:
         serializedVersion: 2
         x: 1422
@@ -493,7 +493,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_28
+      name: General Use_Button
       rect:
         serializedVersion: 2
         x: 1492
@@ -515,7 +515,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_29
+      name: Browser_Menu Bar
       rect:
         serializedVersion: 2
         x: 602
@@ -537,7 +537,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_30
+      name: Top Modal
       rect:
         serializedVersion: 2
         x: 898
@@ -559,7 +559,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_31
+      name: Icon_Online
       rect:
         serializedVersion: 2
         x: 1062
@@ -581,7 +581,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_32
+      name: Browser_Button_Normal
       rect:
         serializedVersion: 2
         x: 1220
@@ -603,7 +603,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_33
+      name: MenuBar_Button_Highlight
       rect:
         serializedVersion: 2
         x: 1422
@@ -625,7 +625,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_34
+      name: ScrollBar_Button
       rect:
         serializedVersion: 2
         x: 1480
@@ -647,7 +647,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_35
+      name: General Use
       rect:
         serializedVersion: 2
         x: 752
@@ -669,7 +669,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_36
+      name: Icon_Offline
       rect:
         serializedVersion: 2
         x: 1062
@@ -691,7 +691,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_37
+      name: Icon_HeliosSect
       rect:
         serializedVersion: 2
         x: 1106
@@ -713,7 +713,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_38
+      name: Chatbox
       rect:
         serializedVersion: 2
         x: 0
@@ -735,7 +735,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_39
+      name: Browser
       rect:
         serializedVersion: 2
         x: 534
@@ -757,7 +757,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_40
+      name: Notification
       rect:
         serializedVersion: 2
         x: 1068
@@ -779,7 +779,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_41
+      name: Browser_Button_Pressed
       rect:
         serializedVersion: 2
         x: 1220
@@ -801,7 +801,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_42
+      name: Volume Slider
       rect:
         serializedVersion: 2
         x: 1368
@@ -823,7 +823,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_43
+      name: Task Bar
       rect:
         serializedVersion: 2
         x: 1071
@@ -845,7 +845,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_44
+      name: Browser_Button_Highlighted
       rect:
         serializedVersion: 2
         x: 1220
@@ -867,7 +867,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_45
+      name: Scrollbar_Background
       rect:
         serializedVersion: 2
         x: 1070
@@ -889,7 +889,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_46
+      name: Map_Pin
       rect:
         serializedVersion: 2
         x: 593
@@ -911,15 +911,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_6
+      name: Photo Border_outside
       rect:
         serializedVersion: 2
         x: 1556
-        y: 402
+        y: 404
         width: 406
         height: 390
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 28, y: 28, z: 26, w: 24}
       customData: 
       outline: []
@@ -933,7 +933,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DesktopUI_Spritesheet(1024, 512)_7
+      name: Photo Border_Inside
       rect:
         serializedVersion: 2
         x: 1552
@@ -941,7 +941,7 @@ TextureImporter:
         width: 401
         height: 385
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 22, y: 22, z: 22, w: 22}
       customData: 
       outline: []
@@ -970,8 +970,13 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      DesktopUI_Spritesheet(1024, 512)_0: -589399035
-      DesktopUI_Spritesheet(1024, 512)_1: 1666071375
+      Browser: -374862312
+      Browser_Button_Highlighted: 118157908
+      Browser_Button_Normal: -451568629
+      Browser_Button_Pressed: -1704046404
+      Browser_Menu Bar: -1880539293
+      Chatbox: -2088502639
+      Chatbox_Inside: -1562790273
       DesktopUI_Spritesheet(1024, 512)_10: 633662665
       DesktopUI_Spritesheet(1024, 512)_11: -1054624565
       DesktopUI_Spritesheet(1024, 512)_12: -1295550342
@@ -984,39 +989,34 @@ TextureImporter:
       DesktopUI_Spritesheet(1024, 512)_19: 194083908
       DesktopUI_Spritesheet(1024, 512)_2: 1610637121
       DesktopUI_Spritesheet(1024, 512)_20: 1014548953
-      DesktopUI_Spritesheet(1024, 512)_21: 986950610
-      DesktopUI_Spritesheet(1024, 512)_22: -1127976690
       DesktopUI_Spritesheet(1024, 512)_23: 1854983418
-      DesktopUI_Spritesheet(1024, 512)_24: -811245138
-      DesktopUI_Spritesheet(1024, 512)_25: 241807263
-      DesktopUI_Spritesheet(1024, 512)_26: -1562790273
-      DesktopUI_Spritesheet(1024, 512)_27: 1257894683
-      DesktopUI_Spritesheet(1024, 512)_28: 1666560205
-      DesktopUI_Spritesheet(1024, 512)_29: -1880539293
       DesktopUI_Spritesheet(1024, 512)_3: 1620833253
-      DesktopUI_Spritesheet(1024, 512)_30: -307145874
-      DesktopUI_Spritesheet(1024, 512)_31: 965198303
-      DesktopUI_Spritesheet(1024, 512)_32: -451568629
-      DesktopUI_Spritesheet(1024, 512)_33: -1921325957
-      DesktopUI_Spritesheet(1024, 512)_34: -585929445
-      DesktopUI_Spritesheet(1024, 512)_35: 397712636
-      DesktopUI_Spritesheet(1024, 512)_36: 523402378
-      DesktopUI_Spritesheet(1024, 512)_37: 2063447732
-      DesktopUI_Spritesheet(1024, 512)_38: -2088502639
-      DesktopUI_Spritesheet(1024, 512)_39: -374862312
       DesktopUI_Spritesheet(1024, 512)_4: -821662761
-      DesktopUI_Spritesheet(1024, 512)_40: 603443615
-      DesktopUI_Spritesheet(1024, 512)_41: -1704046404
-      DesktopUI_Spritesheet(1024, 512)_42: 197066202
-      DesktopUI_Spritesheet(1024, 512)_43: 578282166
-      DesktopUI_Spritesheet(1024, 512)_44: 118157908
-      DesktopUI_Spritesheet(1024, 512)_45: -1725539654
-      DesktopUI_Spritesheet(1024, 512)_46: -1796569581
       DesktopUI_Spritesheet(1024, 512)_5: 1385419839
-      DesktopUI_Spritesheet(1024, 512)_6: -632180916
-      DesktopUI_Spritesheet(1024, 512)_7: 1540459101
       DesktopUI_Spritesheet(1024, 512)_8: 708529762
       DesktopUI_Spritesheet(1024, 512)_9: -915347931
+      General Use: 397712636
+      General Use_Button: 1666560205
+      Icon_HeliosSect: 2063447732
+      Icon_Offline: 523402378
+      Icon_Online: 965198303
+      Map_Pin: -1796569581
+      MenuBar_Button_Highlight: -1921325957
+      MenuBar_Button_Normal: 241807263
+      MenuBar_Button_Pressed: 1257894683
+      Notification: 603443615
+      Photo Border_Inside: 1540459101
+      Photo Border_outside: -632180916
+      Profile Photo: -811245138
+      ScrollBar_Button: -585929445
+      Scrollbar_Background: -1725539654
+      Task Bar: 578282166
+      TaskBar_Button_Highlight: 1666071375
+      TaskBar_Button_Normal: -589399035
+      TaskBar_Button_Pressed: 986950610
+      Taskbar_Button_Notification: -1127976690
+      Top Modal: -307145874
+      Volume Slider: 197066202
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
