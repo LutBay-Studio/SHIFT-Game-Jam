@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: October 07
     postText: Found some of @Juarez vinyl records today... We would wear socks and
       dance-slide around the living room =) #Memories #Vinyl #Jazz #Armstrong
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
@@ -26,6 +27,7 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: 
     postText: I think I've had too much wine tonight
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []

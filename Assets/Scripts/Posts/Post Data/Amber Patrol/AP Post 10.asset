@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: October 03
     postText: "\U0001F602 Apparently asking people to verify their identities is
       now considered \"authoritarianism.\" You know what else is inconvenient? Getting
       robbed, getting attacked, and having NO ONE around to help you. Some of us

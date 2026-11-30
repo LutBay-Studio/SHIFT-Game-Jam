@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postDate: January 01
     postText: "<b>THE SUN NEVER RISES ON A MORE BEAUTIFUL CITY! \n\nDID YOU KNOW:</b>
       Zama's name comes from an old Mayan word meaning \"City of Dawn\"?! How fitting!
       A city built around the promise of a new day, and what a bountiful promise

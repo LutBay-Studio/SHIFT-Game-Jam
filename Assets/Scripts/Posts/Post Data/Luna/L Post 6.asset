@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: August 18
     postText: Still miss you dad, your still the best journalist i know and its too
       bad cause you disappear during the Helios Sect affair, you would love to uncover
       that whole scandal.

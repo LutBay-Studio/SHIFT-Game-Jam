@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: august 14
     postText: "The only good memories back at my Ma\u2019s place \U0001F3E0 was the
       jazz music. \U0001F3B5 James Callahun was on repeat! I would rather listen
       to him all day than listen to my parent yapping at me constantly. \U0001F624

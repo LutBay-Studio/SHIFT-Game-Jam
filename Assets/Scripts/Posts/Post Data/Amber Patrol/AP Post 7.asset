@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: April 02
     postText: "BOYCOTT ALERT!! \U0001F6A8\u2615 Word on the street is certain independent
       cafes in Sector B are refusing to install state-approved loyalty scanners so
       \"off-grid\" freeloaders can pay in untraceable cash! Disgusting!! Real patriots
@@ -25,7 +26,10 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: 
+    postDate: 
+    postText: "WHOA, my friends and i used to hang out there, I totally called it
+      months ago, the barista\u2019s stare really really weird, or he\u2019s just
+      sad idk"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

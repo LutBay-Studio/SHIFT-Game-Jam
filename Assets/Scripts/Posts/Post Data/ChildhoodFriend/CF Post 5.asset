@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postDate: June 11
     postText: "Just digging in my closet where I found 2 tickets to Blue\u2019s Jazz
       Club \U0001F3B7\U0001F3BA. Funny enough me and @KissNEstelle were supposed
       to go together \U0001F91D but when we arrived, the band supposed to perform

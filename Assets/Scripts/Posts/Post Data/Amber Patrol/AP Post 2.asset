@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: bd82e16aaaa277246932c28fd561970f, type: 2}
+    postDate: October 02
     postText: "Woke crybabies are whining AGAIN about the new biometric checkpoint
       delays \U0001F644 Newsflash, snowflakes: if you have nothing to hide, you have
       NOTHING to fear! Only criminals and resistance rats complain about the cameras
