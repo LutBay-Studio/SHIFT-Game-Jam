@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: May 16
     postText: I know how to use #Hashtags now! #How are you doing, friends?
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags:

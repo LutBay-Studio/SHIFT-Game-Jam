@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: October 17
     postText: This post has been automatically flagged and deleted for containing
       malicious content.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
@@ -22,11 +23,13 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postDate: 
     postText: What happened??
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: 
     postText: Someone said Eponine from Les Miserables was a female cuck and Estelle
       lost it
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}

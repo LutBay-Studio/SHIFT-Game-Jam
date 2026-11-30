@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: January 09
     postText: Finally made an account cuz @Luna was pestering me, so hey gang! (Don't
       expect much from me)
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
@@ -22,6 +23,7 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+    postDate: 
     postText: Welcome to the future babe ;P
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []

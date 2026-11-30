@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: May 04
     postText: Plenty of copies to proofread today. Expecting more from revisions
       as well later today.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
@@ -23,18 +24,21 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
   commentsList:
   - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
+    postDate: 
     postText: What is this, a productivity report? Damn girl, say how you really
       feel.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: 
     postText: This comment has been automatically flagged and deleted for containing
       malicious content.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: 
     postText: This comment has been automatically flagged and deleted for containing
       malicious content.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}

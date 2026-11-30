@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: February 08
     postText: 'Finally got around to organizing the old records. So many wonderful
       artists in here! If anyone knows where I can find more classic jazz albums,
       please let me know. #Classic #Vinyl '

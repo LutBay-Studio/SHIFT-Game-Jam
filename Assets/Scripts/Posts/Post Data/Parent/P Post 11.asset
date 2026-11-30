@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: November 05
     postText: 'WHOEVER SENT ME A MESSAGE USING MY DEAD SON''S ACCOUNT: THIS IS NOT
       FUNNY. SHOW SOME RESPECT FOR A GRIEVING MOTHER AND WIFE'
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
@@ -22,12 +23,14 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: 
     postText: If i repotr the acount, will our pictures be deleted? I dn't havbe
       copies @HeliosSect @AmberPatrol
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: 
     postText: Sorry for the typos... If I report the account, will our pictures be
       deleted? I don't have copies of them @HeliosSect @AmberPatrol
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postDate: August 24
     postText: "<b>The SUN shines bright on us as always!\n</b>\nMaru was saved by
       the ServeAlliance(State Emergency Hotline) after terrorists targeted their
       lottery winnings.\_\_\n\nMaru who has reportedly won a life changing amount
@@ -32,12 +33,17 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: 
+    postDate: 
+    postText: Heyy @HeatWave i reported a mugging near Maple and Ninth, these dumbasses
+      just wore facemasks. Later, I found out the SOLARs were looking for me. Guess
+      they wanted to thank me!
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
-    postText: 
+    postDate: 
+    postText: thank the suns, SOLARs got in time to save maru, those terroristt should
+      not get a dime
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

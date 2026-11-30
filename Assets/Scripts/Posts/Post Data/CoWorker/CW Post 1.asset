@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 244984f1745510a43a2f9d66240b92d2, type: 2}
+    postDate: May 23
     postText: "In the crib. Straight up \u201Csinging it\u201D and by \u201Cit\u201D,
       haha, well. Let\u2019s just say. My favorite jazz hits of the OGs. Weird how
       Jazz can bring out the motion with the emotion, you know? Like a story starting
@@ -39,12 +40,16 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
-    postText: 
+    postDate: 
+    postText: "isn\u2019t this what makes jazz music so beautiful? Maybe i wil try
+      to make a story from pieces of jazz songs in my collection!"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
-    postText: 
+    postDate: 
+    postText: "Quite a long post to read but OMG a fellow Cab Calloway listener!
+      What other tunes u listenin\u2019 to?"
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

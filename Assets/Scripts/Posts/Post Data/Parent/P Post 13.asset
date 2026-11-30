@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
+    postDate: September 11
     postText: Someone knocked on my door today, I was so excited. I thought it was
       a visitor but it was just a delivery. Thank you @HeliosSect for my beautiful
       birthday cake #Classic
