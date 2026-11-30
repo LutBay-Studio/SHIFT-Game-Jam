@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postDate: September 05
     postText: 'WARNING: There are reports of malicious individuals taking over innocent
       people''s social media accounts. Protect yourselves, protect our city. Report
       any suspicious behavior. #LightTheWay'

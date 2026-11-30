@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    postDate: November 07
     postText: Apologies to everyone, I'll be taking some time off from here. If you
       have my number, you know how to reach me. Thank you everyone for your kind
       words.

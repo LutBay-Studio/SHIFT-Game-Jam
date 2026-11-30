@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postDate: August 03
     postText: "<b>The SUN shines bright on us as always and BY THE SUN! Robby Pattyson
       is STARRING in WHAT???\n</b>\nThey said that AI will take over and steal our
       jobs from us but they lied, it is Robby Pattyson who will steal all our jobs
@@ -28,12 +29,17 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
-    postText: 
+    postDate: 
+    postText: I mean he is versatile actor, it a shame he didnt get ratman, he could
+      act JUST WITH HIS EYES OMG
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}
   - userInfo: {fileID: 11400000, guid: 19d62feaf10ccb2419416781ffa295f9, type: 2}
-    postText: 
+    postDate: 
+    postText: "@KissNEstelle your fav is playing the president now? didn\u2019t he
+      play doctor broom in SCU? dudes takin every role, last year he was the main
+      guy in rune."
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 244984f1745510a43a2f9d66240b92d2, type: 2}
+    postDate: October 18
     postText: "I don\u2019t understand the issue with these so called \u201Cfreedom
       fighters\u201D, we live in a statistically safer community and all they\u2019re
       doing is ruining that statistic. I\u2019d rather suck the dick that feeds me
@@ -26,7 +27,10 @@ MonoBehaviour:
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 48086d0554765a147b094fa474a0b933, type: 2}
-    postText: 
+    postDate: 
+    postText: EXACTLY. We are able to continue with our normal lives as a human society
+      until those terrorists came along. They are the reason that my daughter got
+      caught in the crosshair. They TOOK AWAY my daughter from me.
     tagOptions: {fileID: 11400000, guid: 1d088c94c04e41e4fa434533b281df7e, type: 2}
     postTags: []
     postSprite: {fileID: 0}

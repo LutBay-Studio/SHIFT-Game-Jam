@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PostData
   mainPost:
     userInfo: {fileID: 11400000, guid: 0b918a0952fb5e64082ea5d5dcff54e8, type: 2}
+    postDate: November 07
     postText: 'WARNING: Rumors of citizens conspiring with members of the anarchist
       organization known as "Libertad de la Noche" have caused civil unrest and distrust
       among your fellow man. The Helios Sect urges citizens to not be scammed or
