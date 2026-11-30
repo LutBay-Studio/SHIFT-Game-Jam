@@ -37,7 +37,7 @@ public class AudioManager : MonoBehaviour
 
         public string Key => string.IsNullOrWhiteSpace(id) ? (clip != null ? clip.name : "") : id;
 
-        public void ApplyTo(AudioSource s)
+        public void ApplyTo(AudioSource s, float master = 1f)
         {
             if (s == null) return;
             s.clip = clip;
@@ -46,7 +46,7 @@ public class AudioManager : MonoBehaviour
             s.playOnAwake = playOnAwake;
             s.loop = loop;
             s.priority = priority;
-            s.volume = volume;
+            s.volume = volume * master;
             s.pitch = pitch;
             s.panStereo = stereoPan;
             s.spatialBlend = spatialBlend;
@@ -54,7 +54,7 @@ public class AudioManager : MonoBehaviour
     }
 
     public static AudioManager Instance { get; private set; }
-
+    [Range(0f, 1f)] public float masterVolume = 1f;
     public List<Sound> sounds = new List<Sound>();
 
     private Dictionary<string, Sound> lookup;
@@ -131,7 +131,7 @@ public class AudioManager : MonoBehaviour
             go.transform.SetParent(transform, false);
 
             var src = go.AddComponent<AudioSource>();
-            sound.ApplyTo(src);
+            sound.ApplyTo(src, masterVolume);
             sound.source = src;
             spawned++;
 
@@ -152,7 +152,7 @@ public class AudioManager : MonoBehaviour
     private void ApplySettingsToAll()
     {
         foreach (var sound in sounds)
-            sound.ApplyTo(sound.source);
+            sound.ApplyTo(sound.source, masterVolume);
     }
 
     [ContextMenu("Remove All Spawned Audio Sources")]
@@ -185,5 +185,12 @@ public class AudioManager : MonoBehaviour
     {
         foreach (var sound in sounds)
             sound.ApplyTo(sound.source);
+    }
+
+    public void SetMasterVolume(float value)
+    {
+        masterVolume = Mathf.Clamp01(value);
+        foreach (var sound in sounds)
+            sound.ApplyTo(sound.source, masterVolume);
     }
 }
