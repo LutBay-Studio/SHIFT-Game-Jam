@@ -817,8 +817,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Be the first to like this!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
+  m_sharedMaterial: {fileID: -9014208061725085003, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -964,7 +964,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 180.44, y: -145.98401}
+  m_AnchoredPosition: {x: 0, y: -2972.804}
   m_SizeDelta: {x: 350.88, y: 0}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &8159144659436673253
@@ -1191,8 +1191,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: '<link="@TheAmberPatrol">@TheAmberPatrol</link> '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
+  m_sharedMaterial: {fileID: -9014208061725085003, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1431,8 +1431,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Nov 30
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
+  m_sharedMaterial: {fileID: -9014208061725085003, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2084,7 +2084,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f27f7326fe29a4545a129c1c2897eac1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PostContentHandler
-  postData: {fileID: 11400000, guid: b744b84463fb81840ab0ef67e2e7a851, type: 2}
+  postData: {fileID: 0}
   userIconImage: {fileID: 3862015099304382530}
   usernameText: {fileID: 6937491874771187658}
   postDateText: {fileID: 4381459203130701613}
@@ -2130,8 +2130,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 180.44, y: -106.537}
-  m_SizeDelta: {x: 350.88, y: 0}
+  m_AnchoredPosition: {x: 0, y: -2933.357}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &8204974346068060222
 CanvasRenderer:
@@ -2167,8 +2167,8 @@ MonoBehaviour:
     don't want our streets turning into a lawless wasteland, report suspicious neighbors
     IMMEDIATELY. Silence is treason! \U0001F694\U0001F525"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
+  m_sharedMaterial: {fileID: -9014208061725085003, guid: f925e7c696653b0418853edb0cbbb66c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

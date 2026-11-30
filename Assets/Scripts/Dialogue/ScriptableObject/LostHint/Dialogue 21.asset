@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Dialogue 21
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue_ScriptableObject
   dialogueName: Estelle
-  textBody: Melodies...tunes... clearly its something music related. I should try
-    looking in that direction.
+  textBody: "Weird, I don\u2019t think there\u2019s anything wrong with these pictures.
+    Maybe I can find the answer in their posts..."
