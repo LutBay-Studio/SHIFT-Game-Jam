@@ -27,6 +27,7 @@ public class PostData : ScriptableObject
 
     public string MainUserName { get { return mainPost.userInfo.UserName; } }
     public Sprite MainUserIcon { get { return mainPost.userInfo.UserIcon; } }
+    public string PostDate { get { return mainPost.postDate; } }
     public string MainPostContentText { get { return mainPost.postText; } }
     public string[] MainPostTags { get { return mainPost.postTags; } }
     public Sprite MainPostSprite { get { return mainPost.postSprite; } }

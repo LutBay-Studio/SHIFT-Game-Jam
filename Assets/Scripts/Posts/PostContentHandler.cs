@@ -13,6 +13,7 @@ public class PostContentHandler : MonoBehaviour
 
     [SerializeField] private Image userIconImage;
     [SerializeField] private TextMeshProUGUI usernameText;
+    [SerializeField] private TextMeshProUGUI postDateText;
     [SerializeField] private TextMeshProUGUI postContentText;
     [SerializeField] private Image postImage;
 
@@ -45,6 +46,7 @@ public class PostContentHandler : MonoBehaviour
 
         userIconImage.sprite = postData.MainUserIcon;
         usernameText.text = $"<link=\"{postData.MainUserName}\">{postData.MainUserName}</link> ";
+        postDateText.text = postData.PostDate;
 
         string contentText = $"{postData.MainPostContentText}";
 

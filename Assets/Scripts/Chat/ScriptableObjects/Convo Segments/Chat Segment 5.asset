@@ -16,7 +16,7 @@ MonoBehaviour:
   - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
     needsPlayerInput: 0
     messageEntries:
-    - message: "I\u2019ll bite. Why now?"
+    - message: What happened to the photo?
       abbreviatedMessage: 
     typingStartDelay: 0
     postMessageWait: 2
