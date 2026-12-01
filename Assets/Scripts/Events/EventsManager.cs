@@ -50,7 +50,10 @@ public class EventsManager : MonoBehaviour
     /// <param name="eventName">The key used to look up the event in the event dictionary.</param>
     public void TriggerCustomEvent(string eventName)
     {
-        if (eventDictionary.TryGetValue(eventName, out var e)) e?.Invoke(eventName);
+        if (eventDictionary.TryGetValue(eventName, out var e))
+        {print("Event: " + eventName);
+            e?.Invoke(eventName);
+        }
         else Debug.LogWarning($"No event named '{eventName}'", this);
     }
 

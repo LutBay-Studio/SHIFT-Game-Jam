@@ -437,16 +437,20 @@ MonoBehaviour:
   chatBatches:
   - batchID: Intro Chat
     convoSegment: {fileID: 11400000, guid: 73ed1cb494b8397408fdcebff865f122, type: 2}
+    batchFinishID: 
   npcImage: {fileID: 8588591791522380093}
   playerImage: {fileID: 1619094928334339513}
   chatStatusIndicatorImage: {fileID: 1488824363957214617}
   chatHeaderText: {fileID: 7636301832694742508}
   chatEntryPrefab: {fileID: 2613402768731775297, guid: 8cac783f797771c44bee2643108112a4, type: 3}
+  chatScrollViewHandler: {fileID: 521984296689918864}
   chatRectTransform: {fileID: 5424692083330389729}
   optionButtons:
   - {fileID: 6618456348425194188}
   - {fileID: 1849606685494984194}
   - {fileID: 654610849233278999}
+  chatFlaggedPrefab: {fileID: 8752051934266503952, guid: ed63b4012efbce8448908d2f87b76697, type: 3}
+  offlinePrefab: {fileID: 5206257463632097441, guid: 58b6ab9adf35fda4ca59bf3456d82e67, type: 3}
 --- !u!114 &142338748873445033
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1959,6 +1963,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 82f95884333762c439466c0a4258a588, type: 3}
+--- !u!114 &521984296689918864 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 229462493638474587, guid: 82f95884333762c439466c0a4258a588, type: 3}
+  m_PrefabInstance: {fileID: 293089254669572299}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48ad24f57c99c3a41aa84bd421630731, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChatScrollViewHandler
 --- !u!114 &7481816614414663781 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7189297025418860718, guid: 82f95884333762c439466c0a4258a588, type: 3}

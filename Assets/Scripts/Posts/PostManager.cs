@@ -12,6 +12,14 @@ public class PostDataGroup
 
 public class PostManager : MonoBehaviour
 {
+    private enum FilterMode
+    {
+        None,
+        Tag,
+        User,
+        Post
+    }
+
     [SerializeField] private DropdownOptions tagOptions;
     [SerializeField] private UserDatabase userDatabase;
     [SerializeField] private PostDatabase postDatabase;
@@ -20,12 +28,17 @@ public class PostManager : MonoBehaviour
     [SerializeField] private Button returnButton;
     [SerializeField] private TextMeshProUGUI feedHeaderText;
 
+    [Tooltip("Enabled when the return button is clicked while filtering by a single post.")]
+    [SerializeField] private GameObject enableOnPostReturn;
+
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> postGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
     [ReadOnly][SerializeField] private SerializableDictionary<string, PostDataGroup> userPostGroupDictionary = new SerializableDictionary<string, PostDataGroup>();
 
+    private FilterMode currentFilterMode = FilterMode.None;
+
     private void Awake()
     {
-        returnButton.onClick.AddListener(ShowAllPosts);
+        returnButton.onClick.AddListener(OnReturnClicked);
         returnButton.gameObject.SetActive(false);
         UpdatePostDictionary();
     }
@@ -105,34 +118,70 @@ public class PostManager : MonoBehaviour
 
     public void FilterPostsByTag(string tag)
     {
-        if (postGroupDictionary.TryGetValue(tag, out var group))
-            feedContentHandler.InitFeed(group.posts.ToArray());
-        else
+        if (!postGroupDictionary.TryGetValue(tag, out var group))
+        {
             Debug.LogWarning($"PostManager: no tag group found for '{tag}'");
+            return;
+        }
 
+        feedContentHandler.InitFeed(group.posts.ToArray());
+
+        currentFilterMode = FilterMode.Tag;
         feedHeaderText.text = $"Showing posts for {tag}";
-
         returnButton.gameObject.SetActive(true);
     }
 
     public void FilterPostsByUser(string userName)
     {
-        if (userPostGroupDictionary.TryGetValue(userName, out var group))
-            feedContentHandler.InitFeed(group.posts.ToArray());
-        else
+        if (!userPostGroupDictionary.TryGetValue(userName, out var group))
+        {
             Debug.LogWarning($"PostManager: no user group found for '{userName}'");
+            return;
+        }
 
-        if (group.posts[0].MainUserNPCStatus)
-            feedHeaderText.text = $"{userName.Replace("@","")}'s Posts";
-        else
-            feedHeaderText.text = $"Your Posts";
+        feedContentHandler.InitFeed(group.posts.ToArray());
+
+        currentFilterMode = FilterMode.User;
+
+        bool isNpc = group.posts.Count > 0 && group.posts[0].MainUserNPCStatus;
+        feedHeaderText.text = isNpc
+            ? $"{userName.Replace("@", "")}'s Posts"
+            : "Your Posts";
 
         returnButton.gameObject.SetActive(true);
     }
 
+    public void FilterPostsByPost(PostData post)
+    {
+        if (post == null)
+        {
+            Debug.LogWarning("PostManager: FilterPostsByPost called with a null post");
+            return;
+        }
+
+        feedContentHandler.InitFeed(new[] { post });
+
+        currentFilterMode = FilterMode.Post;
+
+        feedHeaderText.text = post.MainUserNPCStatus
+            ? $"{GetPostUserName(post).Replace("@", "")}'s Post"
+            : "Your Post";
+
+        returnButton.gameObject.SetActive(true);
+    }
+
+    private void OnReturnClicked()
+    {        if (currentFilterMode == FilterMode.Post && enableOnPostReturn != null)
+            enableOnPostReturn.SetActive(true);
+        ShowAllPosts();
+        // Only enable the object when returning from a single-post filter
+
+    }
+
     public void ShowAllPosts()
     {
-        feedHeaderText.text = $"Home";
+        currentFilterMode = FilterMode.None;
+        feedHeaderText.text = "Home";
         returnButton.gameObject.SetActive(false);
         feedContentHandler.ResetFeed();
     }

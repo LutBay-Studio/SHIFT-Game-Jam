@@ -26,6 +26,8 @@ public class ProfileManager : MonoBehaviour
     [SerializeField] private GalleryImagesHandler galleryImagesHandler;
 
     private string PlayerUserName = "Player";
+    private string currentProfile = "Player";
+    [SerializeField] private PostManager postMgr;
 
     private void Start()
     {
@@ -33,7 +35,7 @@ public class ProfileManager : MonoBehaviour
 
         SetProfileToPlayer();
 
-        returnButton.onClick.AddListener(SetProfileToPlayer);
+        //returnButton.onClick.AddListener(SetProfileToPlayer);
     }
 
 #if UNITY_EDITOR
@@ -75,11 +77,18 @@ public class ProfileManager : MonoBehaviour
         }
     }
 
+    public void ViewCurrentProfilePosts()
+    {
+        postMgr.FilterPostsByUser(currentProfile);
+    }
+
     private void UpdateProfileSidebar(UserInfo userProfile)
     {
+        currentProfile = userProfile.UserName;
         profileImage.sprite = userProfile.UserIcon;
         int photoCount = userProfile.Gallery?.SpriteList?.Count ?? 0;
         profileAlbumText.text = $"Photo Album ({photoCount})";
+        galleryImagesHandler.ShowGallery(userProfile.UserName);
 
         fullNameText.text = userProfile.RealName;
 
@@ -121,6 +130,6 @@ public class ProfileManager : MonoBehaviour
             locationText.gameObject.SetActive(false);
         }
 
-        galleryImagesHandler.ShowGallery(userProfile.UserName);
+        
     }
 }

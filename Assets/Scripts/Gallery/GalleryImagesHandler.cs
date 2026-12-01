@@ -28,38 +28,41 @@ public class GalleryImagesHandler : MonoBehaviour
 
     private GameObject currentGallery;
 
-    private void Awake()
+    private void Start()
     {
-        // Only fills in galleries that are missing; existing ones are untouched.
-        SpawnMissingGalleries();
-
+        string first = "";
         foreach (UserInfo user in userDatabase.Users)
         {
+            if (first == "")
+            {
+                first = user.UserName;
+            }
             if (user != null && galleries.TryGetValue(user.UserName, out GameObject g) && g != null)
                 g.SetActive(false);
         }
+        galleries[first].SetActive(true);
+        ShowGallery(first);
     }
 
     public void ShowGallery(string userName)
     {
-        if (currentGallery != null)
-            currentGallery.SetActive(false);
-
-        if (!galleries.TryGetValue(userName, out GameObject next) || next == null)
+        foreach (var gallery in galleries)
         {
-            Debug.LogWarning($"GalleryImagesHandler: no gallery for '{userName}'");
-            currentGallery = null;
-            return;
+            gallery.Value.SetActive(userName == gallery.Key);
+            if (userName == gallery.Key)
+            {
+                currentGallery = gallery.Value;
+            }
         }
-
-        next.SetActive(true);
-        currentGallery = next;
 
         if (scrollRect != null)
         {
-            scrollRect.content = next.GetComponent<RectTransform>();
+            scrollRect.content = currentGallery.GetComponent<RectTransform>();
             scrollRect.verticalNormalizedPosition = 1f;
         }
+        
+        print("Gallery current:" + currentGallery.name);
+        currentGallery.SetActive(true);
     }
 
     [ContextMenu("Spawn Missing Galleries")]

@@ -352,6 +352,7 @@ GameObject:
   - component: {fileID: 7023220418691636289}
   - component: {fileID: 7189297025418860718}
   - component: {fileID: 6383927688772617779}
+  - component: {fileID: 229462493638474587}
   m_Layer: 5
   m_Name: Scrollbar Vertical
   m_TagString: Untagged
@@ -484,6 +485,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScrollButtonController
   scrollRect: {fileID: 0}
   scrollStep: 0.1
+--- !u!114 &229462493638474587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3286151086827696379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48ad24f57c99c3a41aa84bd421630731, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChatScrollViewHandler
+  snapToBottom: 1
 --- !u!1 &4936540052926736590
 GameObject:
   m_ObjectHideFlags: 0

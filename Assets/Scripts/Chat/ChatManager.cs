@@ -28,6 +28,7 @@ public class ChatManager : MonoBehaviour
     [SerializeField] private Image chatStatusIndicatorImage;
     [SerializeField] private TextMeshProUGUI chatHeaderText;
     [SerializeField] private GameObject chatEntryPrefab;
+    [SerializeField] private ChatScrollViewHandler chatScrollViewHandler;
     [SerializeField] private RectTransform chatRectTransform;
     [SerializeField] private Button[] optionButtons;
 
@@ -148,7 +149,7 @@ public class ChatManager : MonoBehaviour
             {
                 GameObject chatMessage = Instantiate(chatEntryPrefab, chatRectTransform);
                 ChatMessageHandler messageHandler = chatMessage.GetComponent<ChatMessageHandler>();
-                messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry);
+                messageHandler.SetMessageInfo(chatEntry.userInfo, messageEntry, chatScrollViewHandler);
 
                 // New NPC message appeared while the player isn't looking at this chat
                 if (!isPlayerMessage && !IsFocused)
@@ -158,14 +159,17 @@ public class ChatManager : MonoBehaviour
 
                 if (!chatEntry.needsPlayerInput)
                 {
+#if !UNITY_EDITOR
                     yield return new WaitForSeconds(chatEntry.typingStartDelay);
+#endif
                 }
                 isTypingMessage = true; // set before starting, avoids any race with the callback
                 messageHandler.StartTypingSequence();
                 yield return new WaitUntil(() => !isTypingMessage);
             }
-
+#if !UNITY_EDITOR
             yield return new WaitForSeconds(chatEntry.postMessageWait);
+#endif
         }
 
         // Fire the finish event defined on the batch itself.
@@ -265,7 +269,7 @@ public class ChatManager : MonoBehaviour
             b.gameObject.SetActive(false);
         }
     }
-    #endregion
+#endregion
 
     #region Public API
     /// <summary>

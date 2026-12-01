@@ -13,6 +13,7 @@ public class ChatMessageHandler : MonoBehaviour
     private string userName;
     private string message;
     private Color usernameColor = Color.black;
+    private ChatScrollViewHandler scrollViewHandler;
     #endregion
 
     #region Private Methods
@@ -27,11 +28,18 @@ public class ChatMessageHandler : MonoBehaviour
         int usernameCharacterCount = userName.Length + 2;
         messageText.maxVisibleCharacters = usernameCharacterCount;
         messageText.ForceMeshUpdate();
+
+        scrollViewHandler.RequestScroll();
+
         int total = messageText.textInfo.characterCount;
         for (int i = usernameCharacterCount; i <= total; i++)
         {
             messageText.maxVisibleCharacters = i;
-            yield return new WaitForSeconds(0.07f);
+#if !UNITY_EDITOR
+            yield return new WaitForSeconds(0.02f);
+#else
+            yield return null;
+#endif
         }
         messageText.maxVisibleCharacters = int.MaxValue;
         OnTypingComplete?.Invoke();
@@ -45,13 +53,14 @@ public class ChatMessageHandler : MonoBehaviour
     /// </summary>
     /// <param name="userInfo">The user whose name and icon are displayed.</param>
     /// <param name="messageEntry">The message entry providing the message text.</param>
-    public void SetMessageInfo(UserInfo userInfo, MessageEntry messageEntry)
+    public void SetMessageInfo(UserInfo userInfo, MessageEntry messageEntry, ChatScrollViewHandler scroll)
     {
         messageText = GetComponent<TextMeshProUGUI>();
         userName = userInfo.UserName;
         usernameColor = userInfo.CustomTextColor;  
         messageText.text = $"<b><color=#{usernameColor.ToHexString()}>{userName}: </color></b><i> is typing...</i>";
         message = messageEntry.message;
+        scrollViewHandler = scroll;
     }
 
     /// <summary>

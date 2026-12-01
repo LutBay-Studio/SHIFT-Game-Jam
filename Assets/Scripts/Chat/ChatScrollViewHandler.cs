@@ -44,7 +44,7 @@ public class ChatScrollViewHandler : MonoBehaviour
         return count;
     }
 
-    private void RequestScroll()
+    public void RequestScroll()
     {
         if (!isActiveAndEnabled) return;
 
