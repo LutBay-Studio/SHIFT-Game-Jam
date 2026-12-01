@@ -35,7 +35,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 17, y: 10}
+  m_SizeDelta: {x: 11.1, y: 14.23}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2085168091324579958
 CanvasRenderer:
@@ -211,7 +211,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
   m_Padding:
-    m_Left: 4
+    m_Left: 7
     m_Right: 4
     m_Top: 4
     m_Bottom: 4

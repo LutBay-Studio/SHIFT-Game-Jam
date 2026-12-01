@@ -839,6 +839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Button_Scrollbar_Up
       objectReference: {fileID: 0}
+    - target: {fileID: 2492343259197369679, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 6383927688772617779}
     - target: {fileID: 6392486103024717119, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -940,6 +944,14 @@ PrefabInstance:
     - target: {fileID: 1873560474356851173, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
       propertyPath: m_Name
       value: Button_Scrollbar_Down
+      objectReference: {fileID: 0}
+    - target: {fileID: 2492343259197369679, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 6383927688772617779}
+    - target: {fileID: 2492343259197369679, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ScrollDown
       objectReference: {fileID: 0}
     - target: {fileID: 6392486103024717119, guid: 9077288d71aa1494dbf9e88643226e07, type: 3}
       propertyPath: m_Pivot.x

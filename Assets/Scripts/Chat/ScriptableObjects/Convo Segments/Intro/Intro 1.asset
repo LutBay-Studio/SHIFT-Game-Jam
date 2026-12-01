@@ -39,11 +39,11 @@ MonoBehaviour:
     needsPlayerInput: 1
     messageEntries:
     - message: 'What the fuck? is this some kind of sick joke? '
-      abbreviatedMessage: 'What the fuck? is this some kind of sick joke? '
+      abbreviatedMessage: What the fuck...
     - message: "Whoever this is, this isn\u2019t funny."
-      abbreviatedMessage: "Whoever this is, this isn\u2019t funny."
+      abbreviatedMessage: Whoever this is...
     - message: "I\u2019m reporting this to the Helios Sect."
-      abbreviatedMessage: "I\u2019m reporting this to the Helios Sect."
+      abbreviatedMessage: "I\u2019m reporting this..."
     typingStartDelay: 3
     postMessageWait: 2
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}

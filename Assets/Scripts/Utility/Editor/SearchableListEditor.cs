@@ -17,6 +17,11 @@ public class SearchableListsEditor : Editor
     private readonly Dictionary<string, string> searches = new Dictionary<string, string>();
     private readonly Dictionary<string, Rect> listRects = new Dictionary<string, Rect>();
     private static readonly Dictionary<string, Type> objectTypeCache = new Dictionary<string, Type>();
+    private readonly Dictionary<string, Dictionary<int, Rect>> rowRects = new Dictionary<string, Dictionary<int, Rect>>();
+
+    private string draggedListPath;
+    private int draggedIndex = -1;
+    private int dropIndex = -1;
 
     #endregion
 
@@ -57,6 +62,20 @@ public class SearchableListsEditor : Editor
         searches[list.propertyPath] = search;
         bool filtering = !string.IsNullOrEmpty(search);
 
+        if (!rowRects.TryGetValue(list.propertyPath, out Dictionary<int, Rect> rows))
+        {
+            rows = new Dictionary<int, Rect>();
+            rowRects[list.propertyPath] = rows;
+        }
+        if (Event.current.type == EventType.Repaint)
+        {
+            rows.Clear();
+        }
+
+        bool draggingThisList = draggedListPath == list.propertyPath;
+        int moveFrom = -1;
+        int moveTo = -1;
+
         int shown = 0;
         for (int i = 0; i < list.arraySize; i++)
         {
@@ -66,7 +85,14 @@ public class SearchableListsEditor : Editor
                 continue;
             }
 
-            EditorGUILayout.BeginHorizontal();
+            Rect row = EditorGUILayout.BeginHorizontal();
+            if (Event.current.type == EventType.Repaint)
+            {
+                rows[i] = row;
+            }
+
+            drawDragHandle(list, i, rows, ref moveFrom, ref moveTo);
+
             if (element.propertyType == SerializedPropertyType.Generic)
             {
                 EditorGUILayout.PropertyField(element, new GUIContent(getLabel(element, i)), true);
@@ -83,7 +109,20 @@ public class SearchableListsEditor : Editor
                 break;
             }
             EditorGUILayout.EndHorizontal();
+
+            if (draggingThisList && Event.current.type == EventType.Repaint && i == dropIndex && dropIndex != draggedIndex)
+            {
+                float y = dropIndex < draggedIndex ? row.yMin : row.yMax;
+                EditorGUI.DrawRect(new Rect(row.x, y - 1f, row.width, 2f), new Color(0.24f, 0.48f, 0.9f));
+            }
             shown++;
+        }
+
+        // Applied after the loop so the array is not reordered while it is still being drawn
+        if (moveFrom >= 0 && moveTo >= 0)
+        {
+            list.MoveArrayElement(moveFrom, moveTo);
+            GUI.changed = true;
         }
 
         EditorGUILayout.BeginHorizontal();
@@ -141,6 +180,95 @@ public class SearchableListsEditor : Editor
         }
 
         e.Use();
+    }
+
+    /// <summary>
+    /// Draws a grab handle for one list element and handles click-and-drag reordering with it.
+    /// </summary>
+    /// <param name="list">The serialized list the element belongs to.</param>
+    /// <param name="index">The element's index in the list.</param>
+    /// <param name="rows">The row rectangles recorded during the last repaint, keyed by element index.</param>
+    /// <param name="moveFrom">Set to the dragged element's index when a drag finishes.</param>
+    /// <param name="moveTo">Set to the index the element should move to when a drag finishes.</param>
+    private void drawDragHandle(SerializedProperty list, int index, Dictionary<int, Rect> rows, ref int moveFrom, ref int moveTo)
+    {
+        Rect handle = GUILayoutUtility.GetRect(16f, EditorGUIUtility.singleLineHeight, GUILayout.Width(16f));
+        int id = GUIUtility.GetControlID(FocusType.Passive, handle);
+        Event e = Event.current;
+
+        switch (e.GetTypeForControl(id))
+        {
+            case EventType.Repaint:
+                var color = new Color(0.55f, 0.55f, 0.55f);
+                float centerY = handle.center.y;
+                for (int line = -1; line <= 1; line++)
+                {
+                    EditorGUI.DrawRect(new Rect(handle.x + 3f, centerY + line * 4f - 1f, 10f, 2f), color);
+                }
+                EditorGUIUtility.AddCursorRect(handle, MouseCursor.MoveArrow);
+                break;
+
+            case EventType.MouseDown:
+                if (e.button == 0 && handle.Contains(e.mousePosition))
+                {
+                    GUIUtility.hotControl = id;
+                    draggedListPath = list.propertyPath;
+                    draggedIndex = index;
+                    dropIndex = index;
+                    e.Use();
+                }
+                break;
+
+            case EventType.MouseDrag:
+                if (GUIUtility.hotControl == id)
+                {
+                    dropIndex = getNearestRow(rows, e.mousePosition.y, dropIndex);
+                    e.Use();
+                    Repaint();
+                }
+                break;
+
+            case EventType.MouseUp:
+                if (GUIUtility.hotControl == id)
+                {
+                    GUIUtility.hotControl = 0;
+                    if (dropIndex >= 0 && dropIndex != index)
+                    {
+                        moveFrom = index;
+                        moveTo = dropIndex;
+                    }
+                    draggedListPath = null;
+                    draggedIndex = -1;
+                    dropIndex = -1;
+                    e.Use();
+                    Repaint();
+                }
+                break;
+        }
+    }
+
+    /// <summary>
+    /// Finds which visible row is closest to a vertical mouse position.
+    /// </summary>
+    /// <param name="rows">The row rectangles keyed by element index.</param>
+    /// <param name="mouseY">The mouse's vertical position.</param>
+    /// <param name="fallback">The index to return if there are no rows.</param>
+    /// <returns>The element index of the closest row.</returns>
+    private static int getNearestRow(Dictionary<int, Rect> rows, float mouseY, int fallback)
+    {
+        int best = fallback;
+        float bestDistance = float.MaxValue;
+        foreach (KeyValuePair<int, Rect> pair in rows)
+        {
+            Rect r = pair.Value;
+            float distance = mouseY < r.yMin ? r.yMin - mouseY : mouseY > r.yMax ? mouseY - r.yMax : 0f;
+            if (distance < bestDistance)
+            {
+                bestDistance = distance;
+                best = pair.Key;
+            }
+        }
+        return best;
     }
 
     /// <summary>
