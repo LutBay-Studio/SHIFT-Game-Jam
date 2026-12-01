@@ -13,6 +13,7 @@ public struct ChatBatch
 {
     public string batchID;
     public ConvoSegment convoSegment;
+    public string batchFinishID;
 }
 #endregion
 
@@ -39,11 +40,12 @@ public class ChatManager : MonoBehaviour
     private int selectedOption = -1;
     private int lastPlayerChoice = 0;
     private ConvoSegment currentChat;
+    private string currentFinishID;
     private bool isTypingMessage = false;
     private bool hasUnread = false;
     private UserInfo playerInfo;
     private DesktopWindow window;
-    private Dictionary<string, ConvoSegment> chatDictionary = new Dictionary<string, ConvoSegment>();
+    private Dictionary<string, ChatBatch> chatDictionary = new Dictionary<string, ChatBatch>();
 
     // No window means nothing to gate on, so treat it as always focused.
     private bool IsFocused => window == null || window.IsFocused;
@@ -56,7 +58,7 @@ public class ChatManager : MonoBehaviour
 
         foreach (ChatBatch b in chatBatches)
         {
-            if (!chatDictionary.TryAdd(b.batchID, b.convoSegment))
+            if (!chatDictionary.TryAdd(b.batchID, b))
             {
                 Debug.LogWarning($"Duplicate Chat ID: {b.batchID}", this);
             }
@@ -89,6 +91,7 @@ public class ChatManager : MonoBehaviour
     /// <summary>
     /// Plays through every entry of the current chat, handling player choices, typing delays and message spawning.
     /// Entries that have no message for the current branch are skipped instantly.
+    /// When finished, triggers the batch's finish event.
     /// </summary>
     private IEnumerator ChatSequence()
     {
@@ -164,7 +167,12 @@ public class ChatManager : MonoBehaviour
 
             yield return new WaitForSeconds(chatEntry.postMessageWait);
         }
-        EventsManager.Instance.TriggerCustomEvent(currentChat.CompleteConvoEventId);
+
+        // Fire the finish event defined on the batch itself.
+        if (!string.IsNullOrEmpty(currentFinishID))
+        {
+            EventsManager.Instance.TriggerCustomEvent(currentFinishID);
+        }
     }
 
     /// <summary>
@@ -288,14 +296,15 @@ public class ChatManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Looks up the chat with the given ID and starts playing it.
+    /// Looks up the chat batch with the given ID and starts playing it.
     /// </summary>
     /// <param name="chatID">The batch ID of the chat to start.</param>
     public void StartChat(string chatID)
     {
-        if (chatDictionary.TryGetValue(chatID, out var e))
+        if (chatDictionary.TryGetValue(chatID, out ChatBatch batch))
         {
-            currentChat = e;
+            currentChat = batch.convoSegment;
+            currentFinishID = batch.batchFinishID;
         }
         else
         {

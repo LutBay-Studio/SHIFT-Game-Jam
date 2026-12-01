@@ -12216,7 +12216,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 943161796}
   m_HandleRect: {fileID: 943161794}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -54130,6 +54130,150 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.size
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[0].batchID
+      value: Intro 1 Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[1].batchID
+      value: Intro 2 Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[2].batchID
+      value: Intro 3 Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[3].batchID
+      value: Intro 4 Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[4].batchID
+      value: Luna Image Reveal Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[5].batchID
+      value: Wrong Cake Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[6].batchID
+      value: More Puzzles Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[7].batchID
+      value: 2 Answer A Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[8].batchID
+      value: 2 Answer B Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[9].batchID
+      value: Flagged Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[10].batchID
+      value: CAL Clue Fail Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[11].batchID
+      value: Report Luna Chat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[1].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 94ef6db54ec91c94688106b9568e2fe2, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[2].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 0e9ba46ff5b4a99408eda43766d98967, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[3].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 6adab9a9cee17d040ae13c4ea1119887, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[4].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 81863d1d0cb35c540877dba6a3fee9a0, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[5].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: b2e400c6ebcd35140aea8fac4a3c713e, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[6].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 11c0ff183cb733b4e9c60a9609908d7c, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[7].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: 4bf24669a287f90468fc6b70c8327f31, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[8].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: bcf48fce7aeeda044ad13650a89ed3da, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[9].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: acec6e2e460100247a0e075cc77493e9, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[0].batchFinishID
+      value: Intro 1 Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[10].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: d9e239c5a97249342a22e49bb216e02e, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[11].convoSegment
+      value: 
+      objectReference: {fileID: 11400000, guid: f518dd9a1cd88a4459432aad93d47238, type: 2}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[1].batchFinishID
+      value: Intro 2 Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[2].batchFinishID
+      value: Intro 3 Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[3].batchFinishID
+      value: Intro 4 Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[4].batchFinishID
+      value: Luna Image Reveal Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[5].batchFinishID
+      value: Wrong Cake Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[6].batchFinishID
+      value: More Puzzles Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[7].batchFinishID
+      value: 2 Answer A Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[8].batchFinishID
+      value: 2 Answer B Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[9].batchFinishID
+      value: Flagged Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[10].batchFinishID
+      value: CAL Clue Fail Chat Done
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097682459007717522, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: chatBatches.Array.data[11].batchFinishID
+      value: Report Luna Chat Done
+      objectReference: {fileID: 0}
     - target: {fileID: 6428402441348305248, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -54153,6 +54297,10 @@ PrefabInstance:
     - target: {fileID: 6885156478939513972, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481816614414663781, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
+      propertyPath: m_Value
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7545736151535094565, guid: 2cdd9f445a0f2e64282781bcfa5fd8d1, type: 3}
       propertyPath: m_SizeDelta.x
