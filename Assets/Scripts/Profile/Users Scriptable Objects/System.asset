@@ -16,9 +16,10 @@ MonoBehaviour:
   userName: System
   realName: System
   profileNote: System
-  userIcon: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  userIcon: {fileID: 21300000, guid: 81e52fc9514abd5499add92eb4c1015b, type: 3}
   isOnline: 1
   networksList: []
   birthdayDate: 
   location: 
   galleryData: {fileID: 0}
+  customTextColor: {r: 0, g: 0, b: 0, a: 1}

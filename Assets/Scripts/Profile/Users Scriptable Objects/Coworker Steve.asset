@@ -15,10 +15,12 @@ MonoBehaviour:
   isNPC: 1
   userName: '@UrFriendSteve'
   realName: Steve Basillo
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  profileNote: 
+  userIcon: {fileID: 21300000, guid: f6a2c867d8a59b146b6b3f474adbf04d, type: 3}
   isOnline: 0
   networksList:
   - Neighborhood Liaison Sector C
   birthdayDate: 
   location: Sector C3, City of Zama
   galleryData: {fileID: 0}
+  customTextColor: {r: 0, g: 0, b: 0, a: 1}

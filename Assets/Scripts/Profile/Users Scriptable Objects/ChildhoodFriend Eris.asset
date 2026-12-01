@@ -15,9 +15,11 @@ MonoBehaviour:
   isNPC: 1
   userName: '@.NoEris'
   realName: Eris dela Cruz
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  profileNote: 
+  userIcon: {fileID: 21300000, guid: f4f1583c142006241accc02782b4d9d2, type: 3}
   isOnline: 0
   networksList: []
   birthdayDate: 
   location: Sector G1, City of Zama
   galleryData: {fileID: 0}
+  customTextColor: {r: 0, g: 0, b: 0, a: 1}

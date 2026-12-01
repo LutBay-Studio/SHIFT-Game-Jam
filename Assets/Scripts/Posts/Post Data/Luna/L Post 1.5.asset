@@ -20,7 +20,7 @@ MonoBehaviour:
     postTags:
     - '#RememberWhen'
     - '#Throwback'
-    postSprite: {fileID: 0}
+    postSprite: {fileID: 21300000, guid: 944d79eadd055b84b9c13f499d2295e5, type: 3}
   postLikes: []
   commentsList:
   - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: ReportLuna
   m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
   chatEntries:
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - userInfo: {fileID: 11400000, guid: fd9af73d95f7a0044a67f85b79277f88, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: I thought you wanted to be free too, Estelle. I really did.
       abbreviatedMessage: 
     typingStartDelay: 0
     postMessageWait: 1
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - userInfo: {fileID: 11400000, guid: fd9af73d95f7a0044a67f85b79277f88, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: But I suppose that familiar, suffocating warmth was too hard to let
@@ -28,7 +28,7 @@ MonoBehaviour:
       abbreviatedMessage: 
     typingStartDelay: 2
     postMessageWait: 1
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - userInfo: {fileID: 11400000, guid: fd9af73d95f7a0044a67f85b79277f88, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: Goodbye.

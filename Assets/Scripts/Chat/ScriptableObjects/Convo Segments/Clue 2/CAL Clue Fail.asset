@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: CAL Clue Fail
   m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
   chatEntries:
-  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: "Luna, there\u2019s something wrong with this clue..."
       abbreviatedMessage: Hey...
     typingStartDelay: 0
     postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: "Fuck. The backdoor method isn\u2019t seamless. Helios might\u2019ve
@@ -38,7 +38,7 @@ MonoBehaviour:
       abbreviatedMessage: Time to give up.
     typingStartDelay: 2
     postMessageWait: 2
-  - userInfo: {fileID: 11400000, guid: 42d612a0950bd3f418dd6aeb5320f2f6, type: 2}
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
     needsPlayerInput: 0
     messageEntries:
     - message: "It\u2019s okay, we made contingency plans for this. Check other posts,

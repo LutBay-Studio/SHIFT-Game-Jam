@@ -16,9 +16,10 @@ MonoBehaviour:
   userName: '@Juarez'
   realName: Juarez de la Cruz
   profileNote: 
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  userIcon: {fileID: -811245138, guid: 70598a7b80d04924597baf56aa034f3d, type: 3}
   isOnline: 1
   networksList: []
   birthdayDate: 
   location: Sector B1, City of Zama
   galleryData: {fileID: 0}
+  customTextColor: {r: 0, g: 0, b: 0, a: 1}

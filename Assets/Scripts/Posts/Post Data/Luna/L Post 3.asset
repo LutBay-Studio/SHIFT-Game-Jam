@@ -21,6 +21,6 @@ MonoBehaviour:
     postTags:
     - '#Classic'
     - '#Vinyl'
-    postSprite: {fileID: 0}
+    postSprite: {fileID: 21300000, guid: d854d2497d88e8045b304f8489d65bf7, type: 3}
   postLikes: []
   commentsList: []

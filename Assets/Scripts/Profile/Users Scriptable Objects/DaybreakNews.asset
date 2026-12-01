@@ -16,9 +16,10 @@ MonoBehaviour:
   userName: '@DaybreakNews'
   realName: Daybreak News
   profileNote: Breaking news at the break of day
-  userIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  userIcon: {fileID: 21300000, guid: f10d3c97ff9cbbb40bcf53221c48e3c4, type: 3}
   isOnline: 0
   networksList: []
   birthdayDate: 
   location: 
   galleryData: {fileID: 0}
+  customTextColor: {r: 0, g: 0, b: 0, a: 1}

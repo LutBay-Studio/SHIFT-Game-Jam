@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff4e0684fa55f249a7dbb9bd8576952, type: 3}
+  m_Name: Hints
+  m_EditorClassIdentifier: Assembly-CSharp::ConvoSegment
+  chatEntries:
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Big Sale on fresh tuna! Naturally-fed with wild Mackerel!
+      abbreviatedMessage: 
+    typingStartDelay: 0
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "You do know we\u2019re land-locked right? We can\u2019t get fresh
+        caught tuna here."
+      abbreviatedMessage: 
+    typingStartDelay: 2
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "Well you caught on didn\u2019t you? That\u2019s what matters."
+      abbreviatedMessage: 
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 1
+    messageEntries:
+    - message: Can I get some help here?
+      abbreviatedMessage: Help...
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: Have you checked everything in my Album? They should still be up.
+      abbreviatedMessage: Help...
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 864c9b1cc9fb58a4ca6ba63293b7e4fb, type: 2}
+    needsPlayerInput: 1
+    messageEntries:
+    - message: I'm gonna need a little more.
+      abbreviatedMessage: More...
+    typingStartDelay: 1
+    postMessageWait: 1
+  - userInfo: {fileID: 11400000, guid: 4ea5b0d97322a05438df1668239069cd, type: 2}
+    needsPlayerInput: 0
+    messageEntries:
+    - message: "There are plenty of other profiles out there to check, I\u2019m sure
+        they\u2019ll lead you the right way."
+      abbreviatedMessage: Help...
+    typingStartDelay: 1
+    postMessageWait: 1
+  completeConvoEventId: ContingenciesActivate
