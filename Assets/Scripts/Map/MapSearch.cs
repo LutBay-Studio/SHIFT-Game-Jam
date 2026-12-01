@@ -9,6 +9,7 @@ public class MapSearch : MonoBehaviour
     [SerializeField] private TMP_Dropdown streetNameDropdown;
     [SerializeField] private TMP_Dropdown cityNameDropdown;
     [SerializeField] private Button searchButton;
+    [SerializeField] private string correctAddress;
 
     [Header("")]
     [SerializeField] private MapFocus mapFocus;
@@ -60,6 +61,8 @@ public class MapSearch : MonoBehaviour
         searchButton?.onClick.RemoveListener(SearchWaypoint);
     }
 
+    
+
     public void SearchWaypoint()
     {
         string address = CurrentAddress();
@@ -71,6 +74,15 @@ public class MapSearch : MonoBehaviour
             Debug.LogWarning($"No waypoint assigned for address: '{address}'", this);
 
 
+        }
+
+        if (address != correctAddress)
+        {
+            EventsManager.Instance.TriggerCustomEvent("Wrong Address Dialogue");
+        }
+        else
+        {
+            EventsManager.Instance.TriggerCustomEvent("Correct Address Dialogue");
         }
 
     }
