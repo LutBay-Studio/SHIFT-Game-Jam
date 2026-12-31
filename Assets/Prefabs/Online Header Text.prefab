@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 656396771586328458}
   - component: {fileID: 3699571106410746460}
   - component: {fileID: 2616399581408326426}
+  - component: {fileID: 4083490087464691074}
   m_Layer: 5
   m_Name: New Massage Indicator Image
   m_TagString: Untagged
@@ -75,6 +76,50 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4083490087464691074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 16926888866217816}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59761bdcf4626354fb02f3708342147d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LifeCycleEvents
+  hasOnEnableEvent: 1
+  onEnableGameobject:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  hasOnDisableEvent: 0
+  onDisableGameobject:
+    m_PersistentCalls:
+      m_Calls: []
+  hasOnAwakeEvent: 0
+  onAwakeGameobject:
+    m_PersistentCalls:
+      m_Calls: []
+  hasOnStartEvent: 0
+  onStartGameobject:
+    m_PersistentCalls:
+      m_Calls: []
+  hasOnDestroyEvent: 0
+  onDestroyGameobject:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1787121897851380164
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,7 +414,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 0}
     m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.27058825}
     m_PressedColor: {r: 1, g: 1, b: 1, a: 0.49803922}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 0}
     m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.13333334}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1

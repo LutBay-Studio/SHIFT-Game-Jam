@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Gallery
   m_EditorClassIdentifier: Assembly-CSharp::GalleryData
   spriteGalleryList:
-  - {fileID: 21300000, guid: bb157247e783850498923a00a9b38a80, type: 3}
+  - {fileID: 1879727811, guid: 082b8bc6d6f6e404caa55177d2a00bd9, type: 3}
   - {fileID: 21300000, guid: 5ed786cbc34afed489a06b2679fcd0fa, type: 3}
-  - {fileID: 21300000, guid: f7d09c180173387468901fa688fa6339, type: 3}
-  - {fileID: 21300000, guid: 76ee4a7f6dec3b24383044ac6aec1e07, type: 3}
+  - {fileID: 21300000, guid: d854d2497d88e8045b304f8489d65bf7, type: 3}
+  - {fileID: 21300000, guid: 944d79eadd055b84b9c13f499d2295e5, type: 3}
