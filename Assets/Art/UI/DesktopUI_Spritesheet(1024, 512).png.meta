@@ -660,7 +660,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: General Use
+      name: General Use_Square
       rect:
         serializedVersion: 2
         x: 752
@@ -976,7 +976,7 @@ TextureImporter:
         width: 1
         height: 1
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -985,6 +985,72 @@ TextureImporter:
       bones: []
       spriteID: 0ffc5dbb4315df042aea0a2c277a9a43
       internalID: -258613780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: General Use_Circle
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 686
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 42, y: 42, z: 42, w: 42}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d3e6eed97f32749aeff62d74f91d15
+      internalID: 229203456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VolumeSlider_Mute
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 950
+        width: 70
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e48e39fb900a314b930050894239f06
+      internalID: -1198758730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VolumeSlider_Full
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 942
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3988a84f77692f44842c0d66ff8f544
+      internalID: -1129997505
       vertices: []
       indices: 
       edges: []
@@ -1031,8 +1097,9 @@ TextureImporter:
       DesktopUI_Spritesheet(1024, 512)_5: 1385419839
       DesktopUI_Spritesheet(1024, 512)_8: 708529762
       DesktopUI_Spritesheet(1024, 512)_9: -915347931
-      General Use: 397712636
       General Use_Button: 1666560205
+      General Use_Circle: 229203456
+      General Use_Square: 397712636
       Icon_HeliosSect: 2063447732
       Icon_Offline: 523402378
       Icon_Online: 965198303
@@ -1053,6 +1120,8 @@ TextureImporter:
       Taskbar_Button_Notification: -1127976690
       Top Modal: -307145874
       Volume Slider: 197066202
+      VolumeSlider_Full: -1129997505
+      VolumeSlider_Mute: -1198758730
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
